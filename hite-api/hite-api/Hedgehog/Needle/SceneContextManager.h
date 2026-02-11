@@ -1,0 +1,31 @@
+#pragma once
+
+namespace hh::needle {
+    class SupportFXAll;
+    class SceneContextManager : public NeedleRefcountObject {
+    public:
+        csl::ut::MoveArray<intrusive_ptr<SceneContext>> sceneContexts;
+        CNameIDObject* nameId;
+        bool initialized;
+        SupportFXAll* supportFX;
+        csl::ut::MoveArray<intrusive_ptr<ParamBuildJob>> paramBuildJobs;
+
+        SceneContextManager(const char* name, SupportFXAll* supportFX);
+        virtual void Initialize() = 0;
+        virtual uint64_t UnkFunc2() = 0;
+        virtual void UnkFunc3();
+
+        void Setup();
+        void AddSceneContext(SceneContext* sceneContext);
+        void AddParamBuildJob(ParamBuildJob* paramBuildJob);
+        SceneContext* GetSceneContext(unsigned int nameHash) const;
+    };
+
+    class SceneContextManagerNeedle : public SceneContextManager {
+    public:
+        SceneContextManagerNeedle(const char* name, SupportFXAll* supportFX);
+
+        virtual void Initialize() override;
+        virtual uint64_t UnkFunc2() override {}
+    };
+}
