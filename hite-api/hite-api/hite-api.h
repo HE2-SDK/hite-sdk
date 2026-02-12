@@ -115,7 +115,6 @@ namespace hitesdk::ucsl {
 #include <BulletCollision/CollisionShapes/btTriangleIndexVertexArray.h>
 #include <BulletDynamics/Dynamics/btRigidBody.h>
 #include <BulletDynamics/Dynamics/btDiscreteDynamicsWorld.h>
-#include <BulletSoftBody/btSoftRigidDynamicsWorld.h>
 
 #include "Hedgehog/rsdx/rsdx_noncopyable.h"
 #include "Hedgehog/rsdx/core/algo/hhrsdxalgomutex.h"
@@ -897,6 +896,11 @@ namespace hitesdk::ucsl {
 
 #include "Hedgehog/Dv/DvStandardCharacter.h"
 #include "Hedgehog/Dv/DvSceneObjectBase.h"
+
+#include "Application/Game/GameCondition.h"
+
+#include "Application/Graphics/SceneParameters.h"
+#include "Application/Graphics/FxParamManager.h"
 
 namespace hitesdk::ucsl {
     inline csl::fnd::IAllocator* AllocatorSystem::get_allocator() { return hh::fnd::MemoryRouter::GetModuleAllocator(); }

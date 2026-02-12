@@ -115,11 +115,6 @@ PUBLIC ??_GGameGearEmulator@gamegear@game@app@@QEAAXXZ
     mov rax, 0140098690h
     jmp rax
 
-PUBLIC ??_DGameStepListener@game@hh@@QEAAXXZ
-??_DGameStepListener@game@hh@@QEAAXXZ:
-    mov rax, 01400987b0h
-    jmp rax
-
 PUBLIC ?GetRuntimeTypeInfo@GameObject@game@hh@@UEBAPEAXXZ
 ?GetRuntimeTypeInfo@GameObject@game@hh@@UEBAPEAXXZ:
     mov rax, 0140098fc0h
@@ -417,16 +412,6 @@ PUBLIC ?Clean@EggRoboAppearParam@rfl@heur@@CAXPEAU123@@Z
 
 PUBLIC ?Clean@ObjGFieldCylinderSplineSpawner@rfl@heur@@CAXPEAU123@@Z
 ?Clean@ObjGFieldCylinderSplineSpawner@rfl@heur@@CAXPEAU123@@Z:
-    mov rax, 014009ab20h
-    jmp rax
-
-PUBLIC ?Clean@MiniBossChargerHPRateParam@rfl@heur@@CAXPEAU123@@Z
-?Clean@MiniBossChargerHPRateParam@rfl@heur@@CAXPEAU123@@Z:
-    mov rax, 014009ab20h
-    jmp rax
-
-PUBLIC ?Clean@MiniBossTyrantBarrageParam@rfl@heur@@CAXPEAU123@@Z
-?Clean@MiniBossTyrantBarrageParam@rfl@heur@@CAXPEAU123@@Z:
     mov rax, 014009ab20h
     jmp rax
 
@@ -1065,16 +1050,6 @@ PUBLIC ?copyFrom@String@ut@csl@@QEAAXPEBD_K11@Z
     mov rax, 01402fe950h
     jmp rax
 
-PUBLIC ?BBCtx_UnkFunc13@BossGiantContext@app@@UEAA_JXZ
-?BBCtx_UnkFunc13@BossGiantContext@app@@UEAA_JXZ:
-    mov rax, 0140302b83h
-    jmp rax
-
-PUBLIC ?KillPlayer@BossGiantContext@app@@UEAA_NXZ
-?KillPlayer@BossGiantContext@app@@UEAA_NXZ:
-    mov rax, 0140302b83h
-    jmp rax
-
 PUBLIC ??_DFramework@fw@hh@@QEAAXXZ
 ??_DFramework@fw@hh@@QEAAXXZ:
     mov rax, 0140319ac0h
@@ -1197,6 +1172,11 @@ PUBLIC ?GetCameraFrame@CameraService@camera@app@@QEAA?AV?$Handle@VMessenger@fnd@
 
 PUBLIC ?OnAddedToGame@TextureStreamingService@gfx@hh@@UEAAXXZ
 ?OnAddedToGame@TextureStreamingService@gfx@hh@@UEAAXXZ:
+    mov rax, 014031ddf0h
+    jmp rax
+
+PUBLIC ?OnAddedToGame@ObjectWorld@game@hh@@UEAAXXZ
+?OnAddedToGame@ObjectWorld@game@hh@@UEAAXXZ:
     mov rax, 014031ddf0h
     jmp rax
 
@@ -1880,26 +1860,6 @@ PUBLIC ?Clean@ValkyneObjectResourceRflParam@rfl@heur@@CAXPEAU123@@Z
     mov rax, 0140325ed0h
     jmp rax
 
-PUBLIC ?Clean@BossDragonCameraParam@rfl@heur@@CAXPEAU123@@Z
-?Clean@BossDragonCameraParam@rfl@heur@@CAXPEAU123@@Z:
-    mov rax, 0140325fa0h
-    jmp rax
-
-PUBLIC ?Clean@BossDragonChasePathInfo@rfl@heur@@CAXPEAU123@@Z
-?Clean@BossDragonChasePathInfo@rfl@heur@@CAXPEAU123@@Z:
-    mov rax, 0140325fa0h
-    jmp rax
-
-PUBLIC ?Clean@BossDragonCollisionParamBase@rfl@heur@@CAXPEAU123@@Z
-?Clean@BossDragonCollisionParamBase@rfl@heur@@CAXPEAU123@@Z:
-    mov rax, 0140325fa0h
-    jmp rax
-
-PUBLIC ?Clean@BossDragonHitBoxParam@rfl@heur@@CAXPEAU123@@Z
-?Clean@BossDragonHitBoxParam@rfl@heur@@CAXPEAU123@@Z:
-    mov rax, 0140325fa0h
-    jmp rax
-
 PUBLIC ?Clean@GismoBasicParam@rfl@heur@@CAXPEAU123@@Z
 ?Clean@GismoBasicParam@rfl@heur@@CAXPEAU123@@Z:
     mov rax, 0140325fa0h
@@ -2210,11 +2170,6 @@ PUBLIC ?Construct@RifleBeastCableCamera@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@
     mov rax, 0140326cd0h
     jmp rax
 
-PUBLIC ?Construct@MiniBossChagerVerticalRoundBullet@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z
-?Construct@MiniBossChagerVerticalRoundBullet@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z:
-    mov rax, 0140326d10h
-    jmp rax
-
 PUBLIC ?Construct@LegacyModeData@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z
 ?Construct@LegacyModeData@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 0140326d30h
@@ -2232,11 +2187,6 @@ PUBLIC ?Construct@MissionCondition@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@
 
 PUBLIC ?Construct@MissionReward@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z
 ?Construct@MissionReward@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z:
-    mov rax, 0140326de0h
-    jmp rax
-
-PUBLIC ?Construct@MiniBossChargerAttackParam@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z
-?Construct@MiniBossChargerAttackParam@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 0140326de0h
     jmp rax
 
@@ -2267,11 +2217,6 @@ PUBLIC ?Construct@ObjWolfManagerSpawner@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@
 
 PUBLIC ?Construct@SkillNodeParam@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z
 ?Construct@SkillNodeParam@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z:
-    mov rax, 0140326e70h
-    jmp rax
-
-PUBLIC ?Construct@BossGiantThresholdRingSupplyParam@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z
-?Construct@BossGiantThresholdRingSupplyParam@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 0140326e70h
     jmp rax
 
@@ -2317,11 +2262,6 @@ PUBLIC ?Construct@StageKindParam@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z
 
 PUBLIC ?Construct@LabelData@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z
 ?Construct@LabelData@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z:
-    mov rax, 0140327040h
-    jmp rax
-
-PUBLIC ?Construct@MiniBossTyrantBarrageParam@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z
-?Construct@MiniBossTyrantBarrageParam@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 0140327040h
     jmp rax
 
@@ -3565,11 +3505,6 @@ PUBLIC ?Construct@ObjTornadoSpawner@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@
     mov rax, 0140328b00h
     jmp rax
 
-PUBLIC ?Construct@MiniBossSkierBattlePhaseParam@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z
-?Construct@MiniBossSkierBattlePhaseParam@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z:
-    mov rax, 0140328b00h
-    jmp rax
-
 PUBLIC ?Construct@ObjAntonSpawner@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z
 ?Construct@ObjAntonSpawner@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 0140328b20h
@@ -3662,11 +3597,6 @@ PUBLIC ?Construct@ObjRickySpawner@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@
 
 PUBLIC ?Construct@ObjDeathEggSpawner@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z
 ?Construct@ObjDeathEggSpawner@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z:
-    mov rax, 0140328d20h
-    jmp rax
-
-PUBLIC ?Construct@MiniBossTriangleBatteryBullet@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z
-?Construct@MiniBossTriangleBatteryBullet@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 0140328d20h
     jmp rax
 
@@ -3907,11 +3837,6 @@ PUBLIC ?Construct@OptionAudioData@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@
 
 PUBLIC ?Construct@OptionCameraData@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z
 ?Construct@OptionCameraData@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z:
-    mov rax, 01403291e0h
-    jmp rax
-
-PUBLIC ?Construct@MiniBossSpiderLevelBandInterval@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z
-?Construct@MiniBossSpiderLevelBandInterval@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 01403291e0h
     jmp rax
 
@@ -5250,11 +5175,6 @@ PUBLIC ?Clean@ObjCGGRootSpawner@rfl@heur@@CAXPEAU123@@Z
     mov rax, 014032fcb0h
     jmp rax
 
-PUBLIC ?Clean@MiniBossTrackerBaseSpawner@rfl@heur@@CAXPEAU123@@Z
-?Clean@MiniBossTrackerBaseSpawner@rfl@heur@@CAXPEAU123@@Z:
-    mov rax, 014032fcb0h
-    jmp rax
-
 PUBLIC ?Clean@ObjHomingLaserTargetManagerSpawner@rfl@heur@@CAXPEAU123@@Z
 ?Clean@ObjHomingLaserTargetManagerSpawner@rfl@heur@@CAXPEAU123@@Z:
     mov rax, 014032fcb0h
@@ -5663,11 +5583,6 @@ PUBLIC ?Create@ApplicationSequenceRegistry@game@app@@CAPEAV123@PEAVIAllocator@fn
 PUBLIC ??0ApplicationSequenceRegistry@game@app@@QEAA@PEAVIAllocator@fnd@csl@@@Z
 ??0ApplicationSequenceRegistry@game@app@@QEAA@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 014033c9d0h
-    jmp rax
-
-PUBLIC ?Construct@MiniBossBladeConfig@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z
-?Construct@MiniBossBladeConfig@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z:
-    mov rax, 014033e6f0h
     jmp rax
 
 PUBLIC ??0GOCSurfRideTexture@game@app@@QEAA@PEAVIAllocator@fnd@csl@@@Z
@@ -6270,6 +6185,11 @@ PUBLIC ??0FxParamManager@gfx@app@@QEAA@PEAVIAllocator@fnd@csl@@@Z
     mov rax, 0140367ab0h
     jmp rax
 
+PUBLIC ??0FxParamManager@gfx@app@@AEAA@PEAVIAllocator@fnd@csl@@@Z
+??0FxParamManager@gfx@app@@AEAA@PEAVIAllocator@fnd@csl@@@Z:
+    mov rax, 0140367ab0h
+    jmp rax
+
 PUBLIC ?Construct@StageCommonTimeProgressParameter@gfx@hh@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z
 ?Construct@StageCommonTimeProgressParameter@gfx@hh@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 0140368f80h
@@ -6285,9 +6205,369 @@ PUBLIC ?Construct@ProgressTimePairData@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@c
     mov rax, 01403693b0h
     jmp rax
 
+PUBLIC ??_D?$Interpolator@UFxAntiAliasing@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxAntiAliasing@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 01403693c0h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxAtmosphereParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxAtmosphereParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 0140369470h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxBloomParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxBloomParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 0140369520h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxCameraControlParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxCameraControlParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 01403695d0h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxChromaticAberrationParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxChromaticAberrationParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 0140369680h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxColorAccessibilityFilterParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxColorAccessibilityFilterParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 0140369730h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxColorContrastParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxColorContrastParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 01403697e0h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxCyberNoiseEffectParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxCyberNoiseEffectParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 0140369890h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxDOFParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxDOFParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 0140369940h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxDetailParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxDetailParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 0140369aa0h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxDynamicResolutionParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxDynamicResolutionParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 0140369b50h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxGodrayParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxGodrayParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 0140369cb0h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxGpuEnvironmentParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxGpuEnvironmentParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 0140369d60h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxHeatHazeParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxHeatHazeParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 0140369e10h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxInteractiveWaveParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxInteractiveWaveParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 0140369ec0h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxLODParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxLODParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 0140369f70h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxOcclusionCapsuleParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxOcclusionCapsuleParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 014036a0d0h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxPlanarReflectionParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxPlanarReflectionParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 014036a180h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxRLRParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxRLRParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 014036a230h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxRenderOption@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxRenderOption@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 014036a2e0h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxRenderTargetSetting@gfx@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxRenderTargetSetting@gfx@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 014036a390h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxSGGIParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxSGGIParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 014036a440h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxSHLightFieldParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxSHLightFieldParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 014036a4f0h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxSSAOParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxSSAOParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 014036a5a0h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxSceneEnvironmentParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxSceneEnvironmentParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 014036a650h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxScreenBlurParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxScreenBlurParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 014036a700h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxScreenSpaceGodrayParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxScreenSpaceGodrayParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 014036a7b0h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxShadowHeightMapParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxShadowHeightMapParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 014036a860h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxShadowMapParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxShadowMapParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 014036a910h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxTAAParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxTAAParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 014036a9c0h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxTerrainMaterialBlendingParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxTerrainMaterialBlendingParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 014036aa70h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxToneMapParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxToneMapParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 014036ab20h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxVignetteParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxVignetteParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 014036abd0h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxWeatherParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxWeatherParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 014036ac80h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxWindComputeParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxWindComputeParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 014036ad30h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UStageCommonAtmosphereParameter@gfx@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UStageCommonAtmosphereParameter@gfx@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 014036ade0h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UStageCommonTimeProgressParameter@gfx@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UStageCommonTimeProgressParameter@gfx@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 014036ae90h
+    jmp rax
+
 PUBLIC ??_GFxParamManager@gfx@app@@QEAAXXZ
 ??_GFxParamManager@gfx@app@@QEAAXXZ:
     mov rax, 014036af40h
+    jmp rax
+
+PUBLIC ??_DFxParamManager@gfx@app@@QEAAXXZ
+??_DFxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 014036af40h
+    jmp rax
+
+PUBLIC ??_DListener@GameCondition@game@app@@QEAAXXZ
+??_DListener@GameCondition@game@app@@QEAAXXZ:
+    mov rax, 014036b0a0h
+    jmp rax
+
+PUBLIC ?PostStepCallback@FxParamManager@gfx@app@@UEAAXPEAVGameManager@game@hh@@AEBUGameStepInfo@56@@Z
+?PostStepCallback@FxParamManager@gfx@app@@UEAAXPEAVGameManager@game@hh@@AEBUGameStepInfo@56@@Z:
+    mov rax, 014036b110h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxAtmosphereParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxAtmosphereParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 014036bd30h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxBloomParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxBloomParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 014036c110h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxTerrainMaterialBlendingParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxTerrainMaterialBlendingParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 014036c110h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxCameraControlParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxCameraControlParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 014036c380h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxChromaticAberrationParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxChromaticAberrationParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 014036c650h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxColorAccessibilityFilterParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxColorAccessibilityFilterParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 014036c910h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxColorContrastParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxColorContrastParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 014036cc30h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxCyberNoiseEffectParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxCyberNoiseEffectParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 014036cf50h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxDOFParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxDOFParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 014036d250h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxDensityParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxDensityParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 014036d590h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxRLRParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxRLRParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 014036dbe0h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxDynamicResolutionParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxDynamicResolutionParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 014036dbe0h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxLightScatteringParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxLightScatteringParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 014036dea0h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxEffectParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxEffectParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 014036dea0h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxGodrayParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxGodrayParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 014036e1b0h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxGpuEnvironmentParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxGpuEnvironmentParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 014036e510h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxHeatHazeParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxHeatHazeParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 014036e7f0h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxInteractiveWaveParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxInteractiveWaveParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 014036ea40h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxWeatherParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxWeatherParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 014036ea40h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxLODParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxLODParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 014036ecb0h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxOcclusionCapsuleParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxOcclusionCapsuleParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 014036f060h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxPlanarReflectionParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxPlanarReflectionParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 014036f400h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxRenderOption@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxRenderOption@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 014036f6c0h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxRenderTargetSetting@gfx@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxRenderTargetSetting@gfx@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 014036fad0h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxSGGIParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxSGGIParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 014036fd50h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxSHLightFieldParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxSHLightFieldParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 014036ffe0h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxTAAParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxTAAParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 014036ffe0h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxSSAOParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxSSAOParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 01403702d0h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxSceneEnvironmentParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxSceneEnvironmentParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 0140370670h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxScreenBlurParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxScreenBlurParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 0140370990h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxScreenSpaceGodrayParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxScreenSpaceGodrayParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 0140370c50h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxShadowHeightMapParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxShadowHeightMapParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 0140370f40h
     jmp rax
 
 PUBLIC ?AddJobA@?$Interpolator@UFxShadowMapParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
@@ -6300,6 +6580,21 @@ PUBLIC ?AddJob@?$Interpolator@UFxShadowMapParameter@needle@hh@@@FxParamManager@g
     mov rax, 01403711d0h
     jmp rax
 
+PUBLIC ?AddJob@?$Interpolator@UFxToneMapParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxToneMapParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 0140371590h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxVignetteParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxVignetteParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 0140371850h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxWindComputeParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxWindComputeParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 0140371bb0h
+    jmp rax
+
 PUBLIC ?AddJobA@?$Interpolator@UStageCommonTimeProgressParameter@gfx@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
 ?AddJobA@?$Interpolator@UStageCommonTimeProgressParameter@gfx@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
     mov rax, 01403721d0h
@@ -6308,6 +6603,86 @@ PUBLIC ?AddJobA@?$Interpolator@UStageCommonTimeProgressParameter@gfx@hh@@@FxPara
 PUBLIC ?AddJob@?$Interpolator@UStageCommonTimeProgressParameter@gfx@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
 ?AddJob@?$Interpolator@UStageCommonTimeProgressParameter@gfx@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
     mov rax, 01403721d0h
+    jmp rax
+
+PUBLIC ?AddNeedleFxParameterInterpolatorJobById@FxParamManager@gfx@app@@QEAAXI_KPEBXIIM@Z
+?AddNeedleFxParameterInterpolatorJobById@FxParamManager@gfx@app@@QEAAXI_KPEBXIIM@Z:
+    mov rax, 0140372500h
+    jmp rax
+
+PUBLIC ?GetRuntimeTypeInfo@FxParamManager@gfx@app@@UEBAPEAXXZ
+?GetRuntimeTypeInfo@FxParamManager@gfx@app@@UEBAPEAXXZ:
+    mov rax, 0140372560h
+    jmp rax
+
+PUBLIC ?OnAddedToGame@FxParamManager@gfx@app@@UEAAXXZ
+?OnAddedToGame@FxParamManager@gfx@app@@UEAAXXZ:
+    mov rax, 0140372570h
+    jmp rax
+
+PUBLIC ?OnRemovedFromGame@FxParamManager@gfx@app@@UEAAXXZ
+?OnRemovedFromGame@FxParamManager@gfx@app@@UEAAXXZ:
+    mov rax, 01403725b0h
+    jmp rax
+
+PUBLIC ?ReverseJob@?$Interpolator@UFxAntiAliasing@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UFxAntiAliasing@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 01403729a0h
+    jmp rax
+
+PUBLIC ?ReverseJob@?$Interpolator@UStageCommonAtmosphereParameter@gfx@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UStageCommonAtmosphereParameter@gfx@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 01403729a0h
+    jmp rax
+
+PUBLIC ?ReverseJob@?$Interpolator@UFxDetailParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UFxDetailParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 01403729a0h
+    jmp rax
+
+PUBLIC ?ReverseJob@?$Interpolator@UFxAtmosphereParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UFxAtmosphereParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140372a50h
+    jmp rax
+
+PUBLIC ?ReverseJob@?$Interpolator@UFxBloomParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UFxBloomParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140372b10h
+    jmp rax
+
+PUBLIC ?ReverseJob@?$Interpolator@UFxTerrainMaterialBlendingParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UFxTerrainMaterialBlendingParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140372b10h
+    jmp rax
+
+PUBLIC ?ReverseJob@?$Interpolator@UFxRenderTargetSetting@gfx@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UFxRenderTargetSetting@gfx@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140372b10h
+    jmp rax
+
+PUBLIC ?ReverseJob@?$Interpolator@UFxToneMapParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UFxToneMapParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140372bb0h
+    jmp rax
+
+PUBLIC ?ReverseJob@?$Interpolator@UFxCameraControlParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UFxCameraControlParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140372bb0h
+    jmp rax
+
+PUBLIC ?ReverseJob@?$Interpolator@UFxRLRParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UFxRLRParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140372c50h
+    jmp rax
+
+PUBLIC ?ReverseJob@?$Interpolator@UFxChromaticAberrationParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UFxChromaticAberrationParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140372c50h
+    jmp rax
+
+PUBLIC ?ReverseJob@?$Interpolator@UFxDynamicResolutionParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UFxDynamicResolutionParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140372c50h
     jmp rax
 
 PUBLIC ?ReverseJob@?$Interpolator@UFxGpuEnvironmentParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
@@ -6320,14 +6695,84 @@ PUBLIC ?ReverseJob@?$Interpolator@UFxColorAccessibilityFilterParameter@needle@hh
     mov rax, 0140372d00h
     jmp rax
 
-PUBLIC ?SetTweenPosition@?$Interpolator@UFxScreenBlurParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
-?SetTweenPosition@?$Interpolator@UFxScreenBlurParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+PUBLIC ?ReverseJob@?$Interpolator@UFxColorContrastParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UFxColorContrastParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140372d90h
+    jmp rax
+
+PUBLIC ?ReverseJob@?$Interpolator@UFxCyberNoiseEffectParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UFxCyberNoiseEffectParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140372e20h
+    jmp rax
+
+PUBLIC ?ReverseJob@?$Interpolator@UFxDOFParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UFxDOFParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140372ec0h
+    jmp rax
+
+PUBLIC ?ReverseJob@?$Interpolator@UFxDensityParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UFxDensityParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140372f50h
+    jmp rax
+
+PUBLIC ?ReverseJob@?$Interpolator@UFxLightScatteringParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UFxLightScatteringParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140372ff0h
+    jmp rax
+
+PUBLIC ?ReverseJob@?$Interpolator@UFxSceneEnvironmentParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UFxSceneEnvironmentParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140372ff0h
+    jmp rax
+
+PUBLIC ?ReverseJob@?$Interpolator@UFxEffectParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UFxEffectParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140372ff0h
+    jmp rax
+
+PUBLIC ?ReverseJob@?$Interpolator@UFxGodrayParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UFxGodrayParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140373090h
+    jmp rax
+
+PUBLIC ?ReverseJob@?$Interpolator@UFxHeatHazeParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UFxHeatHazeParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140373150h
+    jmp rax
+
+PUBLIC ?ReverseJob@?$Interpolator@UFxInteractiveWaveParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UFxInteractiveWaveParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140373150h
+    jmp rax
+
+PUBLIC ?ReverseJob@?$Interpolator@UFxWeatherParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UFxWeatherParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140373150h
+    jmp rax
+
+PUBLIC ?ReverseJob@?$Interpolator@UFxLODParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UFxLODParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 01403731f0h
+    jmp rax
+
+PUBLIC ?ReverseJob@?$Interpolator@UFxOcclusionCapsuleParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UFxOcclusionCapsuleParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 01403732b0h
+    jmp rax
+
+PUBLIC ?ReverseJob@?$Interpolator@UFxScreenBlurParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UFxScreenBlurParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
     mov rax, 0140373370h
     jmp rax
 
-PUBLIC ?SetTweenPosition@?$Interpolator@UFxPlanarReflectionParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
-?SetTweenPosition@?$Interpolator@UFxPlanarReflectionParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+PUBLIC ?ReverseJob@?$Interpolator@UFxPlanarReflectionParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UFxPlanarReflectionParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
     mov rax, 0140373370h
+    jmp rax
+
+PUBLIC ?ReverseJob@?$Interpolator@UFxRenderOption@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UFxRenderOption@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140373410h
     jmp rax
 
 PUBLIC ?ReverseJob@?$Interpolator@UFxShadowHeightMapParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
@@ -6350,29 +6795,49 @@ PUBLIC ?ReverseJob@?$Interpolator@UFxDentParameter@gfx@hh@@@FxParamManager@gfx@a
     mov rax, 01403734d0h
     jmp rax
 
-PUBLIC ?SetTweenPosition@?$Interpolator@UFxSHLightFieldParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
-?SetTweenPosition@?$Interpolator@UFxSHLightFieldParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+PUBLIC ?ReverseJob@?$Interpolator@UFxSHLightFieldParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UFxSHLightFieldParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
     mov rax, 0140373560h
     jmp rax
 
-PUBLIC ?SetTweenPosition@?$Interpolator@UFxScreenSpaceGodrayParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
-?SetTweenPosition@?$Interpolator@UFxScreenSpaceGodrayParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+PUBLIC ?ReverseJob@?$Interpolator@UFxScreenSpaceGodrayParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UFxScreenSpaceGodrayParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
     mov rax, 0140373560h
     jmp rax
 
-PUBLIC ?SetTweenPosition@?$Interpolator@UFxTAAParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
-?SetTweenPosition@?$Interpolator@UFxTAAParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+PUBLIC ?ReverseJob@?$Interpolator@UFxTAAParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UFxTAAParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
     mov rax, 0140373560h
     jmp rax
 
-PUBLIC ?SetTweenPosition@?$Interpolator@UFxSSAOParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
-?SetTweenPosition@?$Interpolator@UFxSSAOParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+PUBLIC ?ReverseJob@?$Interpolator@UFxSSAOParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UFxSSAOParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
     mov rax, 0140373600h
     jmp rax
 
-PUBLIC ?SetTweenPosition@?$Interpolator@UFxVignetteParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
-?SetTweenPosition@?$Interpolator@UFxVignetteParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+PUBLIC ?ReverseJob@?$Interpolator@UFxShadowMapParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UFxShadowMapParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 01403736a0h
+    jmp rax
+
+PUBLIC ?ReverseJob@?$Interpolator@UFxVignetteParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UFxVignetteParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
     mov rax, 0140373760h
+    jmp rax
+
+PUBLIC ?ReverseJob@?$Interpolator@UFxWindComputeParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UFxWindComputeParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140373800h
+    jmp rax
+
+PUBLIC ?ReverseJob@?$Interpolator@UStageCommonTimeProgressParameter@gfx@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?ReverseJob@?$Interpolator@UStageCommonTimeProgressParameter@gfx@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 01403738a0h
+    jmp rax
+
+PUBLIC ?RemoveNeedleFxParameterInterpolatorJobById@FxParamManager@gfx@app@@QEAAXI_KM@Z
+?RemoveNeedleFxParameterInterpolatorJobById@FxParamManager@gfx@app@@QEAAXI_KM@Z:
+    mov rax, 0140373940h
     jmp rax
 
 PUBLIC ?SetTweenPosition@?$Interpolator@UFxVolumetricShadowParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
@@ -6400,6 +6865,11 @@ PUBLIC ?SetTweenPosition@?$Interpolator@UFxDetailParameter@needle@hh@@@FxParamMa
     mov rax, 0140373990h
     jmp rax
 
+PUBLIC ?SetTweenPosition@?$Interpolator@UFxAtmosphereParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?SetTweenPosition@?$Interpolator@UFxAtmosphereParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140373a20h
+    jmp rax
+
 PUBLIC ?SetTweenPosition@?$Interpolator@UFxBloomParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
 ?SetTweenPosition@?$Interpolator@UFxBloomParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
     mov rax, 0140373ab0h
@@ -6415,44 +6885,159 @@ PUBLIC ?SetTweenPosition@?$Interpolator@UFxRenderTargetSetting@gfx@hh@@@FxParamM
     mov rax, 0140373ab0h
     jmp rax
 
-PUBLIC ?ReverseJob@?$Interpolator@UFxColorContrastParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
-?ReverseJob@?$Interpolator@UFxColorContrastParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+PUBLIC ?SetTweenPosition@?$Interpolator@UFxToneMapParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?SetTweenPosition@?$Interpolator@UFxToneMapParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140373b30h
+    jmp rax
+
+PUBLIC ?SetTweenPosition@?$Interpolator@UFxCameraControlParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?SetTweenPosition@?$Interpolator@UFxCameraControlParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140373b30h
+    jmp rax
+
+PUBLIC ?SetTweenPosition@?$Interpolator@UFxRLRParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?SetTweenPosition@?$Interpolator@UFxRLRParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140373bb0h
+    jmp rax
+
+PUBLIC ?SetTweenPosition@?$Interpolator@UFxChromaticAberrationParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?SetTweenPosition@?$Interpolator@UFxChromaticAberrationParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140373bb0h
+    jmp rax
+
+PUBLIC ?SetTweenPosition@?$Interpolator@UFxDynamicResolutionParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?SetTweenPosition@?$Interpolator@UFxDynamicResolutionParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140373bb0h
+    jmp rax
+
+PUBLIC ?SetTweenPosition@?$Interpolator@UFxGpuEnvironmentParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?SetTweenPosition@?$Interpolator@UFxGpuEnvironmentParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140373c40h
+    jmp rax
+
+PUBLIC ?SetTweenPosition@?$Interpolator@UFxColorAccessibilityFilterParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?SetTweenPosition@?$Interpolator@UFxColorAccessibilityFilterParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140373c40h
+    jmp rax
+
+PUBLIC ?SetTweenPosition@?$Interpolator@UFxColorContrastParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?SetTweenPosition@?$Interpolator@UFxColorContrastParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
     mov rax, 0140373cb0h
     jmp rax
 
-PUBLIC ?ReverseJob@?$Interpolator@UFxLightScatteringParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
-?ReverseJob@?$Interpolator@UFxLightScatteringParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+PUBLIC ?SetTweenPosition@?$Interpolator@UFxCyberNoiseEffectParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?SetTweenPosition@?$Interpolator@UFxCyberNoiseEffectParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140373d20h
+    jmp rax
+
+PUBLIC ?SetTweenPosition@?$Interpolator@UFxDOFParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?SetTweenPosition@?$Interpolator@UFxDOFParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140373da0h
+    jmp rax
+
+PUBLIC ?SetTweenPosition@?$Interpolator@UFxDensityParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?SetTweenPosition@?$Interpolator@UFxDensityParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140373e10h
+    jmp rax
+
+PUBLIC ?SetTweenPosition@?$Interpolator@UFxLightScatteringParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?SetTweenPosition@?$Interpolator@UFxLightScatteringParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
     mov rax, 0140373ea0h
     jmp rax
 
-PUBLIC ?ReverseJob@?$Interpolator@UFxSceneEnvironmentParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
-?ReverseJob@?$Interpolator@UFxSceneEnvironmentParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+PUBLIC ?SetTweenPosition@?$Interpolator@UFxSceneEnvironmentParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?SetTweenPosition@?$Interpolator@UFxSceneEnvironmentParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
     mov rax, 0140373ea0h
     jmp rax
 
-PUBLIC ?ReverseJob@?$Interpolator@UFxEffectParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
-?ReverseJob@?$Interpolator@UFxEffectParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+PUBLIC ?SetTweenPosition@?$Interpolator@UFxEffectParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?SetTweenPosition@?$Interpolator@UFxEffectParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
     mov rax, 0140373ea0h
     jmp rax
 
-PUBLIC ?ReverseJob@?$Interpolator@UFxGodrayParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
-?ReverseJob@?$Interpolator@UFxGodrayParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+PUBLIC ?SetTweenPosition@?$Interpolator@UFxGodrayParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?SetTweenPosition@?$Interpolator@UFxGodrayParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
     mov rax, 0140373f20h
     jmp rax
 
-PUBLIC ?ReverseJob@?$Interpolator@UFxHeatHazeParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
-?ReverseJob@?$Interpolator@UFxHeatHazeParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+PUBLIC ?SetTweenPosition@?$Interpolator@UFxHeatHazeParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?SetTweenPosition@?$Interpolator@UFxHeatHazeParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
     mov rax, 0140373fb0h
     jmp rax
 
-PUBLIC ?ReverseJob@?$Interpolator@UFxInteractiveWaveParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
-?ReverseJob@?$Interpolator@UFxInteractiveWaveParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+PUBLIC ?SetTweenPosition@?$Interpolator@UFxInteractiveWaveParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?SetTweenPosition@?$Interpolator@UFxInteractiveWaveParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
     mov rax, 0140373fb0h
     jmp rax
 
-PUBLIC ?ReverseJob@?$Interpolator@UFxOcclusionCapsuleParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
-?ReverseJob@?$Interpolator@UFxOcclusionCapsuleParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+PUBLIC ?SetTweenPosition@?$Interpolator@UFxWeatherParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?SetTweenPosition@?$Interpolator@UFxWeatherParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140373fb0h
+    jmp rax
+
+PUBLIC ?SetTweenPosition@?$Interpolator@UFxLODParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?SetTweenPosition@?$Interpolator@UFxLODParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140374030h
+    jmp rax
+
+PUBLIC ?SetTweenPosition@?$Interpolator@UFxOcclusionCapsuleParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?SetTweenPosition@?$Interpolator@UFxOcclusionCapsuleParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
     mov rax, 01403740c0h
+    jmp rax
+
+PUBLIC ?SetTweenPosition@?$Interpolator@UFxScreenBlurParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?SetTweenPosition@?$Interpolator@UFxScreenBlurParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140374150h
+    jmp rax
+
+PUBLIC ?SetTweenPosition@?$Interpolator@UFxPlanarReflectionParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?SetTweenPosition@?$Interpolator@UFxPlanarReflectionParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140374150h
+    jmp rax
+
+PUBLIC ?SetTweenPosition@?$Interpolator@UFxRenderOption@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?SetTweenPosition@?$Interpolator@UFxRenderOption@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 01403741d0h
+    jmp rax
+
+PUBLIC ?SetTweenPosition@?$Interpolator@UFxShadowHeightMapParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?SetTweenPosition@?$Interpolator@UFxShadowHeightMapParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140374260h
+    jmp rax
+
+PUBLIC ?SetTweenPosition@?$Interpolator@UFxSGGIParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?SetTweenPosition@?$Interpolator@UFxSGGIParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140374260h
+    jmp rax
+
+PUBLIC ?SetTweenPosition@?$Interpolator@UFxSHLightFieldParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?SetTweenPosition@?$Interpolator@UFxSHLightFieldParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 01403742d0h
+    jmp rax
+
+PUBLIC ?SetTweenPosition@?$Interpolator@UFxScreenSpaceGodrayParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?SetTweenPosition@?$Interpolator@UFxScreenSpaceGodrayParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 01403742d0h
+    jmp rax
+
+PUBLIC ?SetTweenPosition@?$Interpolator@UFxTAAParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?SetTweenPosition@?$Interpolator@UFxTAAParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 01403742d0h
+    jmp rax
+
+PUBLIC ?SetTweenPosition@?$Interpolator@UFxSSAOParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?SetTweenPosition@?$Interpolator@UFxSSAOParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140374350h
+    jmp rax
+
+PUBLIC ?SetTweenPosition@?$Interpolator@UFxShadowMapParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?SetTweenPosition@?$Interpolator@UFxShadowMapParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 01403743e0h
+    jmp rax
+
+PUBLIC ?SetTweenPosition@?$Interpolator@UFxVignetteParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?SetTweenPosition@?$Interpolator@UFxVignetteParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140374470h
     jmp rax
 
 PUBLIC ?SetTweenPosition@?$Interpolator@UFxWindComputeParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
@@ -6460,9 +7045,409 @@ PUBLIC ?SetTweenPosition@?$Interpolator@UFxWindComputeParameter@needle@hh@@@FxPa
     mov rax, 0140374500h
     jmp rax
 
-PUBLIC ?SetTweenPosition@?$Interpolator@UFxWeatherParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
-?SetTweenPosition@?$Interpolator@UFxWeatherParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
-    mov rax, 0140374500h
+PUBLIC ?SetTweenPosition@?$Interpolator@UStageCommonTimeProgressParameter@gfx@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z
+?SetTweenPosition@?$Interpolator@UStageCommonTimeProgressParameter@gfx@hh@@@FxParamManager@gfx@app@@UEAAX_KM@Z:
+    mov rax, 0140374590h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxAntiAliasing@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxAntiAliasing@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140374650h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UStageCommonAtmosphereParameter@gfx@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UStageCommonAtmosphereParameter@gfx@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140374650h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxDetailParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxDetailParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140374650h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxAntiAliasing@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxAntiAliasing@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140374650h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UStageCommonAtmosphereParameter@gfx@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UStageCommonAtmosphereParameter@gfx@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140374650h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxDetailParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxDetailParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140374650h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxAtmosphereParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxAtmosphereParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140374950h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxAtmosphereParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxAtmosphereParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140374950h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxBloomParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxBloomParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140374c70h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxTerrainMaterialBlendingParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxTerrainMaterialBlendingParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140374c70h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxRenderTargetSetting@gfx@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxRenderTargetSetting@gfx@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140374c70h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxBloomParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxBloomParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140374c70h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxTerrainMaterialBlendingParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxTerrainMaterialBlendingParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140374c70h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxRenderTargetSetting@gfx@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxRenderTargetSetting@gfx@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140374c70h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxToneMapParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxToneMapParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140374f70h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxCameraControlParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxCameraControlParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140374f70h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxToneMapParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxToneMapParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140374f70h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxCameraControlParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxCameraControlParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140374f70h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxRLRParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxRLRParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140375270h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxChromaticAberrationParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxChromaticAberrationParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140375270h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxDynamicResolutionParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxDynamicResolutionParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140375270h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxRLRParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxRLRParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140375270h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxChromaticAberrationParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxChromaticAberrationParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140375270h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxDynamicResolutionParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxDynamicResolutionParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140375270h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxGpuEnvironmentParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxGpuEnvironmentParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140375570h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxColorAccessibilityFilterParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxColorAccessibilityFilterParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140375570h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxGpuEnvironmentParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxGpuEnvironmentParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140375570h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxColorAccessibilityFilterParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxColorAccessibilityFilterParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140375570h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxColorContrastParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxColorContrastParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140375850h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxColorContrastParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxColorContrastParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140375850h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxCyberNoiseEffectParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxCyberNoiseEffectParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140375b30h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxCyberNoiseEffectParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxCyberNoiseEffectParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140375b30h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxDOFParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxDOFParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140375e30h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxDOFParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxDOFParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140375e30h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxDensityParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxDensityParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140376110h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxDensityParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxDensityParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140376110h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxLightScatteringParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxLightScatteringParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140376440h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxSceneEnvironmentParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxSceneEnvironmentParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140376440h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxEffectParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxEffectParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140376440h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxLightScatteringParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxLightScatteringParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140376440h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxSceneEnvironmentParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxSceneEnvironmentParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140376440h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxEffectParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxEffectParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140376440h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxGodrayParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxGodrayParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140376720h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxGodrayParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxGodrayParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140376720h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxHeatHazeParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxHeatHazeParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140376a40h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxInteractiveWaveParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxInteractiveWaveParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140376a40h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxWeatherParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxWeatherParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140376a40h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxHeatHazeParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxHeatHazeParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140376a40h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxInteractiveWaveParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxInteractiveWaveParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140376a40h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxWeatherParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxWeatherParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140376a40h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxLODParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxLODParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140376d20h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxLODParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxLODParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140376d20h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxOcclusionCapsuleParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxOcclusionCapsuleParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140377050h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxOcclusionCapsuleParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxOcclusionCapsuleParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140377050h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxScreenBlurParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxScreenBlurParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140377370h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxPlanarReflectionParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxPlanarReflectionParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140377370h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxScreenBlurParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxScreenBlurParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140377370h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxPlanarReflectionParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxPlanarReflectionParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140377370h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxRenderOption@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxRenderOption@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140377670h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxRenderOption@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxRenderOption@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140377670h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxShadowHeightMapParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxShadowHeightMapParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140377990h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxSGGIParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxSGGIParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140377990h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxShadowHeightMapParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxShadowHeightMapParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140377990h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxSGGIParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxSGGIParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140377990h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxSHLightFieldParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxSHLightFieldParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140377c70h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxScreenSpaceGodrayParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxScreenSpaceGodrayParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140377c70h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxTAAParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxTAAParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140377c70h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxSHLightFieldParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxSHLightFieldParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140377c70h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxScreenSpaceGodrayParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxScreenSpaceGodrayParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140377c70h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxTAAParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxTAAParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140377c70h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxSSAOParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxSSAOParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140377f70h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxSSAOParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxSSAOParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140377f70h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxShadowMapParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxShadowMapParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140378290h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxShadowMapParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxShadowMapParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140378290h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxVignetteParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxVignetteParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 01403785c0h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxVignetteParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxVignetteParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 01403785c0h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxWindComputeParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UFxWindComputeParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 01403788f0h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UFxWindComputeParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UFxWindComputeParameter@needle@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 01403788f0h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UStageCommonTimeProgressParameter@gfx@hh@@@FxParamManager@gfx@app@@UEAAXM@Z
+?Update@?$Interpolator@UStageCommonTimeProgressParameter@gfx@hh@@@FxParamManager@gfx@app@@UEAAXM@Z:
+    mov rax, 0140378c20h
+    jmp rax
+
+PUBLIC ?Update@?$Interpolator@UStageCommonTimeProgressParameter@gfx@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z
+?Update@?$Interpolator@UStageCommonTimeProgressParameter@gfx@hh@@@FxParamManager@gfx@app@@UEAA_NM@Z:
+    mov rax, 0140378c20h
     jmp rax
 
 PUBLIC ?UpdateJob@?$Interpolator@UFxAntiAliasing@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z
@@ -6515,8 +7500,18 @@ PUBLIC ?UpdateJob@?$Interpolator@UFxDOFParameter@needle@hh@@@FxParamManager@gfx@
     mov rax, 01403793f0h
     jmp rax
 
+PUBLIC ?UpdateJob@?$Interpolator@UFxDensityParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z
+?UpdateJob@?$Interpolator@UFxDensityParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z:
+    mov rax, 0140379480h
+    jmp rax
+
 PUBLIC ?UpdateJob@?$Interpolator@UFxCyberNPCSSEffectRenderParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z
 ?UpdateJob@?$Interpolator@UFxCyberNPCSSEffectRenderParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z:
+    mov rax, 01403795b0h
+    jmp rax
+
+PUBLIC ?UpdateJob@?$Interpolator@UFxDetailParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z
+?UpdateJob@?$Interpolator@UFxDetailParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z:
     mov rax, 01403795b0h
     jmp rax
 
@@ -6565,6 +7560,11 @@ PUBLIC ?UpdateJob@?$Interpolator@UFxInteractiveWaveParameter@needle@hh@@@FxParam
     mov rax, 01403798a0h
     jmp rax
 
+PUBLIC ?UpdateJob@?$Interpolator@UFxWeatherParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z
+?UpdateJob@?$Interpolator@UFxWeatherParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z:
+    mov rax, 01403798a0h
+    jmp rax
+
 PUBLIC ?UpdateJob@?$Interpolator@UFxLODParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z
 ?UpdateJob@?$Interpolator@UFxLODParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z:
     mov rax, 0140379920h
@@ -6575,9 +7575,29 @@ PUBLIC ?UpdateJob@?$Interpolator@UFxOcclusionCapsuleParameter@needle@hh@@@FxPara
     mov rax, 01403799f0h
     jmp rax
 
+PUBLIC ?UpdateJob@?$Interpolator@UFxScreenBlurParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z
+?UpdateJob@?$Interpolator@UFxScreenBlurParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z:
+    mov rax, 0140379ac0h
+    jmp rax
+
+PUBLIC ?UpdateJob@?$Interpolator@UFxPlanarReflectionParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z
+?UpdateJob@?$Interpolator@UFxPlanarReflectionParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z:
+    mov rax, 0140379ac0h
+    jmp rax
+
+PUBLIC ?UpdateJob@?$Interpolator@UFxRenderOption@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z
+?UpdateJob@?$Interpolator@UFxRenderOption@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z:
+    mov rax, 0140379b40h
+    jmp rax
+
 PUBLIC ?UpdateJob@?$Interpolator@UFxRenderTargetSetting@gfx@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z
 ?UpdateJob@?$Interpolator@UFxRenderTargetSetting@gfx@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z:
     mov rax, 0140379c50h
+    jmp rax
+
+PUBLIC ?UpdateJob@?$Interpolator@UFxSGGIParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z
+?UpdateJob@?$Interpolator@UFxSGGIParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z:
+    mov rax, 0140379cd0h
     jmp rax
 
 PUBLIC ?UpdateJob@?$Interpolator@UFxSHLightFieldParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z
@@ -6595,6 +7615,11 @@ PUBLIC ?UpdateJob@?$Interpolator@UFxTAAParameter@needle@hh@@@FxParamManager@gfx@
     mov rax, 0140379d40h
     jmp rax
 
+PUBLIC ?UpdateJob@?$Interpolator@UFxSSAOParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z
+?UpdateJob@?$Interpolator@UFxSSAOParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z:
+    mov rax, 0140379dd0h
+    jmp rax
+
 PUBLIC ?UpdateJob@?$Interpolator@UFxShadowHeightMapParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z
 ?UpdateJob@?$Interpolator@UFxShadowHeightMapParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z:
     mov rax, 0140379e80h
@@ -6610,6 +7635,11 @@ PUBLIC ?UpdateJob@?$Interpolator@UFxShadowMapParameter@needle@hh@@@FxParamManage
     mov rax, 0140379ee0h
     jmp rax
 
+PUBLIC ?UpdateJob@?$Interpolator@UFxToneMapParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z
+?UpdateJob@?$Interpolator@UFxToneMapParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z:
+    mov rax, 0140379f60h
+    jmp rax
+
 PUBLIC ?UpdateJob@?$Interpolator@UFxVignetteParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z
 ?UpdateJob@?$Interpolator@UFxVignetteParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z:
     mov rax, 0140379fe0h
@@ -6618,16 +7648,6 @@ PUBLIC ?UpdateJob@?$Interpolator@UFxVignetteParameter@needle@hh@@@FxParamManager
 PUBLIC ?UpdateJob@?$Interpolator@UFxWindComputeParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z
 ?UpdateJob@?$Interpolator@UFxWindComputeParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z:
     mov rax, 014037a0a0h
-    jmp rax
-
-PUBLIC ?UpdateJob@?$Interpolator@UFxWeatherParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z
-?UpdateJob@?$Interpolator@UFxWeatherParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z:
-    mov rax, 014037a0a0h
-    jmp rax
-
-PUBLIC ?UpdateJob@?$Interpolator@UFxDetailParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z
-?UpdateJob@?$Interpolator@UFxDetailParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z:
-    mov rax, 014037a190h
     jmp rax
 
 PUBLIC ?UpdateJob@?$Interpolator@UFxVolumetricShadowParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBX@Z
@@ -6717,6 +7737,11 @@ PUBLIC ?Construct@TimeProgressNeedleFxParam@rfl@heur@@CAXPEAU123@PEAVIAllocator@
 
 PUBLIC ??_GSceneParameters@gfx@app@@QEAAXXZ
 ??_GSceneParameters@gfx@app@@QEAAXXZ:
+    mov rax, 014037d4e0h
+    jmp rax
+
+PUBLIC ??_DSceneParameters@gfx@app@@QEAAXXZ
+??_DSceneParameters@gfx@app@@QEAAXXZ:
     mov rax, 014037d4e0h
     jmp rax
 
@@ -13005,11 +14030,6 @@ PUBLIC ?RemoveListener@SoundManager@snd@hh@@QEAAXPEAVSoundManagerListener@23@@Z
     mov rax, 01404bf610h
     jmp rax
 
-PUBLIC ?DoStep@?$GOCStateBase@VBossGiantContext@app@@@fsm@app_cmn@@UEAA_NM@Z
-?DoStep@?$GOCStateBase@VBossGiantContext@app@@@fsm@app_cmn@@UEAA_NM@Z:
-    mov rax, 01404bf698h
-    jmp rax
-
 PUBLIC ?ClearTextElement@DeferredLocalizationInfo@UIListViewItem@ui@hh@@QEAAXXZ
 ?ClearTextElement@DeferredLocalizationInfo@UIListViewItem@ui@hh@@QEAAXXZ:
     mov rax, 01404bf830h
@@ -15028,11 +16048,6 @@ PUBLIC ?Enter@?$GOCPlayerStateBase@VPlayerHsmContext@player@app@@@player@app@@UE
 PUBLIC ?GetStart@DvPage@dv@hh@@UEAAHXZ
 ?GetStart@DvPage@dv@hh@@UEAAHXZ:
     mov rax, 0140561820h
-    jmp rax
-
-PUBLIC ?Construct@BossDragonLaserParam@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z
-?Construct@BossDragonLaserParam@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z:
-    mov rax, 0140564950h
     jmp rax
 
 PUBLIC ?GetBlocks@ResTextureStreamingPackage@gfx@hh@@QEBAPEAUBlock@v1@ntsp@resources@ucsl@@XZ
@@ -18665,9 +19680,19 @@ PUBLIC ?AddWorldListener@ObjectWorld@game@hh@@QEAAXPEAVObjectWorldListener@23@@Z
     mov rax, 01405ceb70h
     jmp rax
 
+PUBLIC ?GetRuntimeTypeInfo@ObjectWorld@game@hh@@UEBAPEAXXZ
+?GetRuntimeTypeInfo@ObjectWorld@game@hh@@UEBAPEAXXZ:
+    mov rax, 01405ced90h
+    jmp rax
+
 PUBLIC ?UpdateCallback@ObjectWorld@game@hh@@UEAAXPEAVGameManager@23@AEBUGameStepInfo@23@@Z
 ?UpdateCallback@ObjectWorld@game@hh@@UEAAXPEAVGameManager@23@AEBUGameStepInfo@23@@Z:
     mov rax, 01405cee10h
+    jmp rax
+
+PUBLIC ?OnRemovedFromGame@ObjectWorld@game@hh@@UEAAXXZ
+?OnRemovedFromGame@ObjectWorld@game@hh@@UEAAXXZ:
+    mov rax, 01405cee80h
     jmp rax
 
 PUBLIC ?RemoveWorldListener@ObjectWorld@game@hh@@QEAAXPEAVObjectWorldListener@23@@Z
@@ -22750,11 +23775,6 @@ PUBLIC ?SetWorldMatrix@EffectHandle@eff@hh@@QEAAXAEBVMatrix34@math@csl@@@Z
     mov rax, 014062a550h
     jmp rax
 
-PUBLIC ??_DBossDragonHomingMissile@app@@QEAAXXZ
-??_DBossDragonHomingMissile@app@@QEAAXXZ:
-    mov rax, 014062a610h
-    jmp rax
-
 PUBLIC ??_DObjChainBooster@app@@QEAAXXZ
 ??_DObjChainBooster@app@@QEAAXXZ:
     mov rax, 014062a610h
@@ -22812,21 +23832,6 @@ PUBLIC ??_DObjStorageKey@app@@QEAAXXZ
 
 PUBLIC ??_DObjWarpStone@app@@QEAAXXZ
 ??_DObjWarpStone@app@@QEAAXXZ:
-    mov rax, 014062a610h
-    jmp rax
-
-PUBLIC ??_DMiniBossDarumaDebris@app@@QEAAXXZ
-??_DMiniBossDarumaDebris@app@@QEAAXXZ:
-    mov rax, 014062a610h
-    jmp rax
-
-PUBLIC ??_DMiniBossTrackerBase@app@@QEAAXXZ
-??_DMiniBossTrackerBase@app@@QEAAXXZ:
-    mov rax, 014062a610h
-    jmp rax
-
-PUBLIC ??_DMiniBossTrackerRingHole@app@@QEAAXXZ
-??_DMiniBossTrackerRingHole@app@@QEAAXXZ:
     mov rax, 014062a610h
     jmp rax
 
@@ -24197,11 +25202,6 @@ PUBLIC ??_DResidentResourceModule@game@app@@QEAAXXZ
 
 PUBLIC ??_DTerrainResourceModule@game@app@@QEAAXXZ
 ??_DTerrainResourceModule@game@app@@QEAAXXZ:
-    mov rax, 0140779e30h
-    jmp rax
-
-PUBLIC ??_DFxParamManager@gfx@app@@QEAAXXZ
-??_DFxParamManager@gfx@app@@QEAAXXZ:
     mov rax, 0140779e30h
     jmp rax
 
@@ -26370,11 +27370,6 @@ PUBLIC ?SetGOCAnimator@AnimatorTriggerListenerBase@anim@app@@QEAAXPEAVGOCAnimato
     mov rax, 01407dbe20h
     jmp rax
 
-PUBLIC ?Clean@MiniBossSumoColliderParam@rfl@heur@@CAXPEAU123@@Z
-?Clean@MiniBossSumoColliderParam@rfl@heur@@CAXPEAU123@@Z:
-    mov rax, 01407de140h
-    jmp rax
-
 PUBLIC ?Clean@ObjEventVolumeSpawner@rfl@heur@@CAXPEAU123@@Z
 ?Clean@ObjEventVolumeSpawner@rfl@heur@@CAXPEAU123@@Z:
     mov rax, 01407de140h
@@ -26758,11 +27753,6 @@ PUBLIC ?OpenFileForWriting@FileSystemNativeLocal@fnd@hh@@UEAAPEAVStreamWriter@23
 PUBLIC ??0BossPostureStandard@enemy@app@@QEAA@PEAVIAllocator@fnd@csl@@@Z
 ??0BossPostureStandard@enemy@app@@QEAA@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 01407e56d0h
-    jmp rax
-
-PUBLIC ?Clean@BossGiantSpawner@rfl@heur@@CAXPEAU123@@Z
-?Clean@BossGiantSpawner@rfl@heur@@CAXPEAU123@@Z:
-    mov rax, 01407e58a0h
     jmp rax
 
 PUBLIC ??0VibrationHapticPlayer@hid@hh@@QEAA@PEAVIAllocator@fnd@csl@@PEAVVibrationWin32@12@HDPEBD_N@Z
@@ -31740,11 +32730,6 @@ PUBLIC ?CalcVisibilityNodeAnimation@needle@hh@@YAXPEBUAnimation@VisibilityAnimat
     mov rax, 0140978c30h
     jmp rax
 
-PUBLIC ?Construct@MiniBossDarumaLevelBand@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z
-?Construct@MiniBossDarumaLevelBand@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z:
-    mov rax, 01409797b9h
-    jmp rax
-
 PUBLIC ?Construct@ObjEruptionControlDeviceManagerredRingNodeUse@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z
 ?Construct@ObjEruptionControlDeviceManagerredRingNodeUse@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 01409797b9h
@@ -34180,24 +35165,9 @@ PUBLIC ??0Canvas@gindows@@QEAA@XZ
     mov rax, 01409ae050h
     jmp rax
 
-PUBLIC ?PPL_UnkFunc0@BossGiantContext@app@@UEAA_JXZ
-?PPL_UnkFunc0@BossGiantContext@app@@UEAA_JXZ:
-    mov rax, 01409afe50h
-    jmp rax
-
-PUBLIC ?PPL_UnkFunc0@BossGiantContext@app@@UEAA_KXZ
-?PPL_UnkFunc0@BossGiantContext@app@@UEAA_KXZ:
-    mov rax, 01409afe50h
-    jmp rax
-
 PUBLIC ?GetMemoryAllocator@gindows@@YAPEAVIAllocator@fnd@csl@@XZ
 ?GetMemoryAllocator@gindows@@YAPEAVIAllocator@fnd@csl@@XZ:
     mov rax, 01409b06e0h
-    jmp rax
-
-PUBLIC ?Construct@BossGiantConfig@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z
-?Construct@BossGiantConfig@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z:
-    mov rax, 01409b0bf0h
     jmp rax
 
 PUBLIC ?Construct@BossRifleBeastConfig@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z
@@ -34400,16 +35370,6 @@ PUBLIC ?Construct@BossHomingPointParam@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@c
     mov rax, 01409ef162h
     jmp rax
 
-PUBLIC ?Clean@MiniBossSumoColliderConfig@rfl@heur@@CAXPEAU123@@Z
-?Clean@MiniBossSumoColliderConfig@rfl@heur@@CAXPEAU123@@Z:
-    mov rax, 0140a07120h
-    jmp rax
-
-PUBLIC ?Clean@MiniBossSumoIKParam@rfl@heur@@CAXPEAU123@@Z
-?Clean@MiniBossSumoIKParam@rfl@heur@@CAXPEAU123@@Z:
-    mov rax, 0140a07120h
-    jmp rax
-
 PUBLIC ??_G?$numpunct@D@std@@QEAAXXZ
 ??_G?$numpunct@D@std@@QEAAXXZ:
     mov rax, 0140a13e90h
@@ -34558,16 +35518,6 @@ PUBLIC ??0_Locimp@locale@std@@QEAA@PEAVIAllocator@fnd@csl@@@Z
 PUBLIC ?__scrt_common_main_seh@@YAHXZ
 ?__scrt_common_main_seh@@YAHXZ:
     mov rax, 0140a298f8h
-    jmp rax
-
-PUBLIC ?BBCtx_UnkFunc6@BossGiantContext@app@@UEAA_JXZ
-?BBCtx_UnkFunc6@BossGiantContext@app@@UEAA_JXZ:
-    mov rax, 0140a29ab4h
-    jmp rax
-
-PUBLIC ?SetCurrentState@BossGiantContext@app@@UEAA_NH@Z
-?SetCurrentState@BossGiantContext@app@@UEAA_NH@Z:
-    mov rax, 0140a29ab4h
     jmp rax
 
 PUBLIC ??0MultiWaitBlock@details@Concurrency@@QEAA@PEAVIAllocator@fnd@csl@@@Z
@@ -37088,11 +38038,6 @@ PUBLIC ?inverse@mathut@needle@hh@@YAXAEAY133MAEAY133$$CBM@Z
 PUBLIC ?ReadInt@NeedleResourceReader@needle@hh@@QEAA_NAEAI@Z
 ?ReadInt@NeedleResourceReader@needle@hh@@QEAA_NAEAI@Z:
     mov rax, 0140a904b0h
-    jmp rax
-
-PUBLIC ?Clean@MiniBossChargerLevelBand@rfl@heur@@CAXPEAU123@@Z
-?Clean@MiniBossChargerLevelBand@rfl@heur@@CAXPEAU123@@Z:
-    mov rax, 0140a9f7f0h
     jmp rax
 
 PUBLIC ?staticRflTypeInfos@RflTypeInfoRegistry@fnd@hh@@0PAPEAVRflTypeInfo@23@A
@@ -45790,11 +46735,6 @@ PUBLIC ?gameServiceClass@ScriptViewService@game@app@@0VGameServiceClass@2hh@@B
     mov rax, 0143fbfcd0h
     jmp rax
 
-PUBLIC ?gameServiceClass@FxParamManager@gfx@app@@0VGameServiceClass@game@hh@@B
-?gameServiceClass@FxParamManager@gfx@app@@0VGameServiceClass@game@hh@@B:
-    mov rax, 0143fbfcf0h
-    jmp rax
-
 PUBLIC ?instance@?$HandleManager@VMovieHandleObj@fmv@hh@@@fnd@hh@@2PEAV123@EA
 ?instance@?$HandleManager@VMovieHandleObj@fmv@hh@@@fnd@hh@@2PEAV123@EA:
     mov rax, 0143fbfe70h
@@ -46780,6 +47720,11 @@ PUBLIC ?CreateSharedDebugDrawResource@DrawSystem@gfnd@hh@@2P6APEAVSharedDebugDra
     mov rax, 0144302dd0h
     jmp rax
 
+PUBLIC ?AddJob@?$Interpolator@UFxAntiAliasing@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxAntiAliasing@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 0144ac443bh
+    jmp rax
+
 PUBLIC ??_DGameGearInputComponent@gamegear@game@app@@QEAAXXZ
 ??_DGameGearInputComponent@gamegear@game@app@@QEAAXXZ:
     mov rax, 0146bf0b10h
@@ -46848,6 +47793,21 @@ PUBLIC ?Construct@FxShadowMapParameter@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@c
 PUBLIC ??0RenderManagerBase@gfnd@hh@@QEAA@PEAVIAllocator@fnd@csl@@@Z
 ??0RenderManagerBase@gfnd@hh@@QEAA@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 0146efb408h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxLightScatteringParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxLightScatteringParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 014713d690h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UFxDetailParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UFxDetailParameter@needle@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 0147151bf0h
+    jmp rax
+
+PUBLIC ?AddJob@?$Interpolator@UStageCommonAtmosphereParameter@gfx@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z
+?AddJob@?$Interpolator@UStageCommonAtmosphereParameter@gfx@hh@@@FxParamManager@gfx@app@@UEAAX_KPEBXIIMI@Z:
+    mov rax, 0147163d60h
     jmp rax
 
 PUBLIC ??_DUIMuseumArtMenu@ui@app@@QEAAXXZ
@@ -46928,6 +47888,11 @@ PUBLIC ??0UIManager@services@heur@@QEAA@PEAVIAllocator@fnd@csl@@@Z
 PUBLIC ??_GUIManager@services@heur@@QEAAXXZ
 ??_GUIManager@services@heur@@QEAAXXZ:
     mov rax, 0148725900h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxEffectParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxEffectParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 014891f23bh
     jmp rax
 
 PUBLIC ?Create@ResSurfRideProject@resources@heur@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z
@@ -47440,6 +48405,11 @@ PUBLIC ??0ObjInfoRegistry@game@hh@@QEAA@PEAVIAllocator@fnd@csl@@@Z
     mov rax, 014c92bc40h
     jmp rax
 
+PUBLIC ??_DObjectWorld@game@hh@@QEAAXXZ
+??_DObjectWorld@game@hh@@QEAAXXZ:
+    mov rax, 014c957fa0h
+    jmp rax
+
 PUBLIC ??_DWorldObjectStatus@game@hh@@QEAAXXZ
 ??_DWorldObjectStatus@game@hh@@QEAAXXZ:
     mov rax, 014c98b3f0h
@@ -47533,6 +48503,11 @@ PUBLIC ?SetEnable@ObjectWorldChunkLayer@game@hh@@QEAAX_N@Z
 PUBLIC ?SetObjectWorldChunk@ObjectWorldChunkLayer@game@hh@@QEAAXPEAVObjectWorldChunk@23@@Z
 ?SetObjectWorldChunk@ObjectWorldChunkLayer@game@hh@@QEAAXPEAVObjectWorldChunk@23@@Z:
     mov rax, 014cfd1b90h
+    jmp rax
+
+PUBLIC ??_D?$Interpolator@UFxDensityParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
+??_D?$Interpolator@UFxDensityParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
+    mov rax, 014d2315f9h
     jmp rax
 
 PUBLIC ??_DUIMuseumMusicMenu@ui@app@@QEAAXXZ
