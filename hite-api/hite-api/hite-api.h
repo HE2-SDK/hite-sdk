@@ -897,10 +897,18 @@ namespace hitesdk::ucsl {
 #include "Hedgehog/Dv/DvStandardCharacter.h"
 #include "Hedgehog/Dv/DvSceneObjectBase.h"
 
+#include "Application/Sound/SoundDirector.h"
+
 #include "Application/Game/GameCondition.h"
 
 #include "Application/Graphics/SceneParameters.h"
 #include "Application/Graphics/FxParamManager.h"
+
+#include "Application/UI/UIGameFrame.h"
+#include "Application/RetroEngine/RetroEngine.h"
+#include "Application/Graphics/GOCRenderTexture2d.h"
+#include "Application/Game/GOCSurfRideTexture.h"
+#include "Application/Game/RetroEngineBridge.h"
 
 namespace hitesdk::ucsl {
     inline csl::fnd::IAllocator* AllocatorSystem::get_allocator() { return hh::fnd::MemoryRouter::GetModuleAllocator(); }

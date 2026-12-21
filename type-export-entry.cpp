@@ -9,6 +9,9 @@ template class hh::fnd::Handle<hh::fnd::Messenger>;
 template class hh::fnd::HandleManager<hh::game::GOComponent>;
 template class hh::fnd::Handle<hh::game::GOComponent>;
 
+template class hh::fnd::HandleManager<hh::snd::SoundPlaybackObject>;
+template class hh::fnd::Handle<hh::snd::SoundPlaybackObject>;
+
 template class app::gfx::FxParamManager::Interpolator<hh::needle::FxBloomParameter>;
 template class app::gfx::FxParamManager::Interpolator<hh::needle::FxDOFParameter>;
 template class app::gfx::FxParamManager::Interpolator<hh::needle::FxColorContrastParameter>;

@@ -276,8 +276,16 @@ namespace hh::game
 		void RemoveGameUpdateListener(GameUpdateListener* listener);
 		void AddListener(GameManagerListener* listener);
 		void RemoveListener(GameManagerListener* listener);
-		void AddComponentListener(ComponentListener* listener);
-		void RemoveComponentListener(ComponentListener* listener);
+		inline void AddComponentListener(ComponentListener* listener) {
+			componentListeners.push_back(listener);
+		}
+		inline void RemoveComponentListener(ComponentListener* listener) {
+			auto idx = componentListeners.find(listener);
+			if (idx == -1)
+				return;
+
+			componentListeners.remove(idx);
+		}
 		void AddGameObjectListener(GameObjectListener* listener);
 		void RemoveGameObjectListener(GameObjectListener* listener);
 		void AddObjectUpdateListener(ObjectUpdateListener* listener);

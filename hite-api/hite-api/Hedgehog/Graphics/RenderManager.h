@@ -15,6 +15,12 @@ namespace hh::gfx {
             inline SModelCreationInfo(csl::fnd::IAllocator* allocator) : attributes{ allocator } {}
         };
 
+        class Listener {
+        public:
+            virtual void RML_UnkFunc0(int64_t a2) {};
+            virtual void RML_UnkFunc1() {};
+        };
+
         class Impl : public fnd::ReferencedObject {
         public:
             // Returns camera info based on viewportdata. id = viewport id
@@ -56,7 +62,7 @@ namespace hh::gfx {
             uint8_t unk27;
             fnd::Reference<fnd::ResourceLoader> resourceLoader;
             uint8_t unk28;
-            csl::ut::MoveArray<void*> unk29;
+            csl::ut::MoveArray<Listener*> listeners;
             uint8_t unk30[128];
             bool unk31;
 
@@ -87,5 +93,6 @@ namespace hh::gfx {
         void GetResolution(unsigned int& resX, unsigned int& resY);
         void SetDynamicResolutionController(DynamicResolutionController dynamicResolutionController);
         DynamicResolutionController* GetDynamicResolutionController() const;
+        void AddListener(Listener* listener);
     };
 }

@@ -510,6 +510,11 @@ PUBLIC ?RemoveConstraint@GOCPhysicalAnimation@pba@hh@@UEAAXH@Z
     mov rax, 01400c7890h
     jmp rax
 
+PUBLIC ?UnkFunc6@RetroEngineBase@retroengine@app@@UEAAXXZ
+?UnkFunc6@RetroEngineBase@retroengine@app@@UEAAXXZ:
+    mov rax, 01400dcb90h
+    jmp rax
+
 PUBLIC ?UnkFunc9@Application@fw@hh@@UEAA_KXZ
 ?UnkFunc9@Application@fw@hh@@UEAA_KXZ:
     mov rax, 01400ddde0h
@@ -800,6 +805,16 @@ PUBLIC ?SetCellProbably@Cast@SurfRide@@UEAAXPEAX@Z
     mov rax, 01400ddde0h
     jmp rax
 
+PUBLIC ?REB_UnkFunc11@RetroEngineBridge@game@app@@UEAA_JXZ
+?REB_UnkFunc11@RetroEngineBridge@game@app@@UEAA_JXZ:
+    mov rax, 01400ddde0h
+    jmp rax
+
+PUBLIC ?UnkFunc10@RetroEngineBase@retroengine@app@@UEAA_JXZ
+?UnkFunc10@RetroEngineBase@retroengine@app@@UEAA_JXZ:
+    mov rax, 01400ddde0h
+    jmp rax
+
 PUBLIC ?GetDependRefcountObject@NeedleRefcountObject@needle@hh@@UEAAPEAV123@XZ
 ?GetDependRefcountObject@NeedleRefcountObject@needle@hh@@UEAAPEAV123@XZ:
     mov rax, 01400ddde0h
@@ -1087,11 +1102,6 @@ PUBLIC ?AddBucket@SetupInfo@BucketedGameUpdater@game@hh@@QEAAXW4GameStepPhase@34
 
 PUBLIC ??_DMyApplication@app@@QEAAXXZ
 ??_DMyApplication@app@@QEAAXXZ:
-    mov rax, 014031cf70h
-    jmp rax
-
-PUBLIC ??_DSoundDirector@snd@app@@QEAAXXZ
-??_DSoundDirector@snd@app@@QEAAXXZ:
     mov rax, 014031cf70h
     jmp rax
 
@@ -5337,7 +5347,7 @@ PUBLIC ??0GameStepListener@game@hh@@QEAA@PEAVIAllocator@fnd@csl@@@Z
 
 PUBLIC ??0RetroEngineBridge@game@app@@QEAA@PEAVIAllocator@fnd@csl@@@Z
 ??0RetroEngineBridge@game@app@@QEAA@PEAVIAllocator@fnd@csl@@@Z:
-    mov rax, 0140331690h
+    mov rax, 0140331540h
     jmp rax
 
 PUBLIC ??_GLegacyModeDataAc@save@app@@QEAAXXZ
@@ -5350,9 +5360,94 @@ PUBLIC ??_GRetroEngineBridge@game@app@@QEAAXXZ
     mov rax, 01403318b0h
     jmp rax
 
-PUBLIC ??0Renderable@RetroEngineBridge@game@app@@QEAA@PEAVIAllocator@fnd@csl@@@Z
-??0Renderable@RetroEngineBridge@game@app@@QEAA@PEAVIAllocator@fnd@csl@@@Z:
+PUBLIC ??_DRetroEngineBridge@game@app@@QEAAXXZ
+??_DRetroEngineBridge@game@app@@QEAAXXZ:
+    mov rax, 01403318b0h
+    jmp rax
+
+PUBLIC ?AddCallback@RetroEngineBridge@game@app@@UEAAXPEAVGameManager@2hh@@@Z
+?AddCallback@RetroEngineBridge@game@app@@UEAAXPEAVGameManager@2hh@@@Z:
     mov rax, 0140331a30h
+    jmp rax
+
+PUBLIC ?REL_UnkFunc13@RetroEngineBridge@game@app@@UEAAXXZ
+?REL_UnkFunc13@RetroEngineBridge@game@app@@UEAAXXZ:
+    mov rax, 0140331b30h
+    jmp rax
+
+PUBLIC ?REL_UnkFunc11@RetroEngineBridge@game@app@@UEAAXXZ
+?REL_UnkFunc11@RetroEngineBridge@game@app@@UEAAXXZ:
+    mov rax, 0140331c30h
+    jmp rax
+
+PUBLIC ?REL_UnkFunc12@RetroEngineBridge@game@app@@UEAAXXZ
+?REL_UnkFunc12@RetroEngineBridge@game@app@@UEAAXXZ:
+    mov rax, 0140331c30h
+    jmp rax
+
+PUBLIC ?REL_UnkFunc11@RetroEngineBridge@game@app@@UEAA_NPEAH0@Z
+?REL_UnkFunc11@RetroEngineBridge@game@app@@UEAA_NPEAH0@Z:
+    mov rax, 01403320d0h
+    jmp rax
+
+PUBLIC ?REL_UnkFunc7@RetroEngineBridge@game@app@@UEAAHXZ
+?REL_UnkFunc7@RetroEngineBridge@game@app@@UEAAHXZ:
+    mov rax, 01403320f0h
+    jmp rax
+
+PUBLIC ?IsCuePlaying@RetroEngineBridge@game@app@@UEAA_NPEBD_J@Z
+?IsCuePlaying@RetroEngineBridge@game@app@@UEAA_NPEBD_J@Z:
+    mov rax, 01403320f0h
+    jmp rax
+
+PUBLIC ?IsCuePlaying@RetroEngineBridge@game@app@@UEAA_NPEBD@Z
+?IsCuePlaying@RetroEngineBridge@game@app@@UEAA_NPEBD@Z:
+    mov rax, 01403320f0h
+    jmp rax
+
+PUBLIC ?REL_UnkFunc16@RetroEngineBridge@game@app@@UEAAHXZ
+?REL_UnkFunc16@RetroEngineBridge@game@app@@UEAAHXZ:
+    mov rax, 0140332270h
+    jmp rax
+
+PUBLIC ?REL_UnkFunc17@RetroEngineBridge@game@app@@UEAAHXZ
+?REL_UnkFunc17@RetroEngineBridge@game@app@@UEAAHXZ:
+    mov rax, 0140332270h
+    jmp rax
+
+PUBLIC ?REL_UnkFunc2@RetroEngineBridge@game@app@@UEAAXXZ
+?REL_UnkFunc2@RetroEngineBridge@game@app@@UEAAXXZ:
+    mov rax, 0140332440h
+    jmp rax
+
+PUBLIC ?PauseCurrentSound@RetroEngineBridge@game@app@@UEAAXXZ
+?PauseCurrentSound@RetroEngineBridge@game@app@@UEAAXXZ:
+    mov rax, 0140332440h
+    jmp rax
+
+PUBLIC ?REL_UnkFunc9@RetroEngineBridge@game@app@@UEAAHXZ
+?REL_UnkFunc9@RetroEngineBridge@game@app@@UEAAHXZ:
+    mov rax, 01403324a0h
+    jmp rax
+
+PUBLIC ?REL_UnkFunc4@RetroEngineBridge@game@app@@UEAAHXZ
+?REL_UnkFunc4@RetroEngineBridge@game@app@@UEAAHXZ:
+    mov rax, 0140332640h
+    jmp rax
+
+PUBLIC ?PlayCue@RetroEngineBridge@game@app@@UEAAHPEBD_J@Z
+?PlayCue@RetroEngineBridge@game@app@@UEAAHPEBD_J@Z:
+    mov rax, 0140332640h
+    jmp rax
+
+PUBLIC ?PlayCue@RetroEngineBridge@game@app@@UEAAHPEBD@Z
+?PlayCue@RetroEngineBridge@game@app@@UEAAHPEBD@Z:
+    mov rax, 0140332640h
+    jmp rax
+
+PUBLIC ?ProcessMessage@RetroEngineBridge@game@app@@UEAA_NAEAVMessage@fnd@hh@@@Z
+?ProcessMessage@RetroEngineBridge@game@app@@UEAA_NAEAVMessage@fnd@hh@@@Z:
+    mov rax, 01403329e0h
     jmp rax
 
 PUBLIC ?RemoveCallback@ObjNpcSonic@app@@UEAAXPEAVGameManager@game@hh@@@Z
@@ -5360,9 +5455,84 @@ PUBLIC ?RemoveCallback@ObjNpcSonic@app@@UEAAXPEAVGameManager@game@hh@@@Z
     mov rax, 0140332a40h
     jmp rax
 
+PUBLIC ?RemoveCallback@RetroEngineBridge@game@app@@UEAAXPEAVGameManager@2hh@@@Z
+?RemoveCallback@RetroEngineBridge@game@app@@UEAAXPEAVGameManager@2hh@@@Z:
+    mov rax, 0140332a40h
+    jmp rax
+
+PUBLIC ?Render@Renderable@RetroEngineBridge@game@app@@UEAAXPEBVRenderableParameter@gfnd@hh@@@Z
+?Render@Renderable@RetroEngineBridge@game@app@@UEAAXPEBVRenderableParameter@gfnd@hh@@@Z:
+    mov rax, 0140332a60h
+    jmp rax
+
+PUBLIC ?REL_UnkFunc3@RetroEngineBridge@game@app@@UEAAXXZ
+?REL_UnkFunc3@RetroEngineBridge@game@app@@UEAAXXZ:
+    mov rax, 0140332b60h
+    jmp rax
+
+PUBLIC ?REL_UnkFunc18@RetroEngineBridge@game@app@@UEAAHXZ
+?REL_UnkFunc18@RetroEngineBridge@game@app@@UEAAHXZ:
+    mov rax, 0140332bc0h
+    jmp rax
+
+PUBLIC ?REB_UnkFunc7@RetroEngineBridge@game@app@@UEAAXD@Z
+?REB_UnkFunc7@RetroEngineBridge@game@app@@UEAAXD@Z:
+    mov rax, 0140332cd0h
+    jmp rax
+
+PUBLIC ?REL_UnkFunc8@RetroEngineBridge@game@app@@UEAAXXZ
+?REL_UnkFunc8@RetroEngineBridge@game@app@@UEAAXXZ:
+    mov rax, 0140332ce0h
+    jmp rax
+
+PUBLIC ?SetMusicVolume@RetroEngineBridge@game@app@@UEAAXM@Z
+?SetMusicVolume@RetroEngineBridge@game@app@@UEAAXM@Z:
+    mov rax, 0140332ce0h
+    jmp rax
+
+PUBLIC ?REB_UnkFunc0@RetroEngineBridge@game@app@@UEAAXXZ
+?REB_UnkFunc0@RetroEngineBridge@game@app@@UEAAXXZ:
+    mov rax, 0140332d50h
+    jmp rax
+
+PUBLIC ?REL_UnkFunc1@RetroEngineBridge@game@app@@UEAAXXZ
+?REL_UnkFunc1@RetroEngineBridge@game@app@@UEAAXXZ:
+    mov rax, 0140332dd0h
+    jmp rax
+
+PUBLIC ?StopAllSounds@RetroEngineBridge@game@app@@UEAAXXZ
+?StopAllSounds@RetroEngineBridge@game@app@@UEAAXXZ:
+    mov rax, 0140332dd0h
+    jmp rax
+
 PUBLIC ?UpdateConfig@GOCEventCollision@game@app@@QEAAXXZ
 ?UpdateConfig@GOCEventCollision@game@app@@QEAAXXZ:
     mov rax, 0140332e40h
+    jmp rax
+
+PUBLIC ?REL_UnkFunc10@RetroEngineBridge@game@app@@UEAAXXZ
+?REL_UnkFunc10@RetroEngineBridge@game@app@@UEAAXXZ:
+    mov rax, 0140332ee0h
+    jmp rax
+
+PUBLIC ?REL_UnkFunc5@RetroEngineBridge@game@app@@UEAAXXZ
+?REL_UnkFunc5@RetroEngineBridge@game@app@@UEAAXXZ:
+    mov rax, 0140332f30h
+    jmp rax
+
+PUBLIC ?StopCue@RetroEngineBridge@game@app@@UEAAXPEBD_J@Z
+?StopCue@RetroEngineBridge@game@app@@UEAAXPEBD_J@Z:
+    mov rax, 0140332f30h
+    jmp rax
+
+PUBLIC ?StopCue@RetroEngineBridge@game@app@@UEAAXPEBD@Z
+?StopCue@RetroEngineBridge@game@app@@UEAAXPEBD@Z:
+    mov rax, 0140332f30h
+    jmp rax
+
+PUBLIC ?Update@RetroEngineBridge@game@app@@UEAAXW4UpdatingPhase@fnd@hh@@AEBUSUpdateInfo@56@@Z
+?Update@RetroEngineBridge@game@app@@UEAAXW4UpdatingPhase@fnd@hh@@AEBUSUpdateInfo@56@@Z:
+    mov rax, 01403330a0h
     jmp rax
 
 PUBLIC ?Create@GameStepListener@game@hh@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z
@@ -5373,6 +5543,16 @@ PUBLIC ?Create@GameStepListener@game@hh@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z
 PUBLIC ??_GRetroEngineHUDRenderer@game@app@@QEAAXXZ
 ??_GRetroEngineHUDRenderer@game@app@@QEAAXXZ:
     mov rax, 0140333430h
+    jmp rax
+
+PUBLIC ??_DRetroEngineHUDRenderer@game@app@@QEAAXXZ
+??_DRetroEngineHUDRenderer@game@app@@QEAAXXZ:
+    mov rax, 0140333430h
+    jmp rax
+
+PUBLIC ?GetRuntimeTypeInfo@RetroEngineHUDRenderer@game@app@@UEBAPEAXXZ
+?GetRuntimeTypeInfo@RetroEngineHUDRenderer@game@app@@UEBAPEAXXZ:
+    mov rax, 01403334c0h
     jmp rax
 
 PUBLIC ?Create@RetroEngineHUDRenderer@game@app@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z
@@ -5415,6 +5595,46 @@ PUBLIC ??_GRetroEngineV5uBridge@game@app@@QEAAXXZ
     mov rax, 01403336b0h
     jmp rax
 
+PUBLIC ??_DRetroEngineV5uBridge@game@app@@QEAAXXZ
+??_DRetroEngineV5uBridge@game@app@@QEAAXXZ:
+    mov rax, 01403336b0h
+    jmp rax
+
+PUBLIC ?AddCallback@RetroEngineV5uBridge@game@app@@UEAAXPEAVGameManager@2hh@@@Z
+?AddCallback@RetroEngineV5uBridge@game@app@@UEAAXPEAVGameManager@2hh@@@Z:
+    mov rax, 01403337b0h
+    jmp rax
+
+PUBLIC ?REB_UnkFunc15@RetroEngineV5uBridge@game@app@@UEAAHXZ
+?REB_UnkFunc15@RetroEngineV5uBridge@game@app@@UEAAHXZ:
+    mov rax, 0140334120h
+    jmp rax
+
+PUBLIC ?REB_UnkFunc3@RetroEngineV5uBridge@game@app@@UEAAHXZ
+?REB_UnkFunc3@RetroEngineV5uBridge@game@app@@UEAAHXZ:
+    mov rax, 01403341a0h
+    jmp rax
+
+PUBLIC ?REB_UnkFunc13@RetroEngineV5uBridge@game@app@@UEAAXXZ
+?REB_UnkFunc13@RetroEngineV5uBridge@game@app@@UEAAXXZ:
+    mov rax, 01403341f0h
+    jmp rax
+
+PUBLIC ?REB_UnkFunc1@RetroEngineV5uBridge@game@app@@UEAAXXZ
+?REB_UnkFunc1@RetroEngineV5uBridge@game@app@@UEAAXXZ:
+    mov rax, 0140334490h
+    jmp rax
+
+PUBLIC ?REB_UnkFunc4@RetroEngineV5uBridge@game@app@@UEAAHXZ
+?REB_UnkFunc4@RetroEngineV5uBridge@game@app@@UEAAHXZ:
+    mov rax, 01403346e0h
+    jmp rax
+
+PUBLIC ?REB_UnkFunc12@RetroEngineV5uBridge@game@app@@UEAAXXZ
+?REB_UnkFunc12@RetroEngineV5uBridge@game@app@@UEAAXXZ:
+    mov rax, 0140334700h
+    jmp rax
+
 PUBLIC ?GetWorldByIdx@GOCRenderTextureUI@ui@app@@QEBAPEAVWorld@needle@hh@@I@Z
 ?GetWorldByIdx@GOCRenderTextureUI@ui@app@@QEBAPEAVWorld@needle@hh@@I@Z:
     mov rax, 0140334840h
@@ -5425,9 +5645,89 @@ PUBLIC ?GetWorldByIdx@GOCRenderTexture@gfx@hh@@QEBAPEAVWorld@needle@3@I@Z
     mov rax, 0140334840h
     jmp rax
 
+PUBLIC ?REB_UnkFunc11@RetroEngineV5uBridge@game@app@@UEAA_JXZ
+?REB_UnkFunc11@RetroEngineV5uBridge@game@app@@UEAA_JXZ:
+    mov rax, 0140334840h
+    jmp rax
+
+PUBLIC ?REB_UnkFunc5@RetroEngineV5uBridge@game@app@@UEAAHXZ
+?REB_UnkFunc5@RetroEngineV5uBridge@game@app@@UEAAHXZ:
+    mov rax, 0140334860h
+    jmp rax
+
+PUBLIC ?REB_UnkFunc14@RetroEngineV5uBridge@game@app@@UEAAHXZ
+?REB_UnkFunc14@RetroEngineV5uBridge@game@app@@UEAAHXZ:
+    mov rax, 0140334880h
+    jmp rax
+
+PUBLIC ?ProcessMessage@RetroEngineV5uBridge@game@app@@UEAA_NAEAVMessage@fnd@hh@@@Z
+?ProcessMessage@RetroEngineV5uBridge@game@app@@UEAA_NAEAVMessage@fnd@hh@@@Z:
+    mov rax, 0140334ac0h
+    jmp rax
+
+PUBLIC ?RemoveCallback@RetroEngineV5uBridge@game@app@@UEAAXPEAVGameManager@2hh@@@Z
+?RemoveCallback@RetroEngineV5uBridge@game@app@@UEAAXPEAVGameManager@2hh@@@Z:
+    mov rax, 0140334eb0h
+    jmp rax
+
+PUBLIC ?REB_UnkFunc16@RetroEngineV5uBridge@game@app@@UEAAHXZ
+?REB_UnkFunc16@RetroEngineV5uBridge@game@app@@UEAAHXZ:
+    mov rax, 0140334fe0h
+    jmp rax
+
+PUBLIC ?REB_UnkFunc6@RetroEngineV5uBridge@game@app@@UEAAXXZ
+?REB_UnkFunc6@RetroEngineV5uBridge@game@app@@UEAAXXZ:
+    mov rax, 0140335060h
+    jmp rax
+
+PUBLIC ?REB_UnkFunc7@RetroEngineV5uBridge@game@app@@UEAAXD@Z
+?REB_UnkFunc7@RetroEngineV5uBridge@game@app@@UEAAXD@Z:
+    mov rax, 0140335170h
+    jmp rax
+
+PUBLIC ?REB_UnkFunc9@RetroEngineV5uBridge@game@app@@UEAAXXZ
+?REB_UnkFunc9@RetroEngineV5uBridge@game@app@@UEAAXXZ:
+    mov rax, 0140335190h
+    jmp rax
+
+PUBLIC ?REB_UnkFunc17@RetroEngineV5uBridge@game@app@@UEAAXXZ
+?REB_UnkFunc17@RetroEngineV5uBridge@game@app@@UEAAXXZ:
+    mov rax, 01403351d0h
+    jmp rax
+
+PUBLIC ?REB_UnkFunc8@RetroEngineV5uBridge@game@app@@UEAAXXZ
+?REB_UnkFunc8@RetroEngineV5uBridge@game@app@@UEAAXXZ:
+    mov rax, 01403351f0h
+    jmp rax
+
+PUBLIC ?REB_UnkFunc10@RetroEngineV5uBridge@game@app@@UEAAXXZ
+?REB_UnkFunc10@RetroEngineV5uBridge@game@app@@UEAAXXZ:
+    mov rax, 0140335220h
+    jmp rax
+
+PUBLIC ?RML_UnkFunc0@RetroEngineV5uBridge@game@app@@UEAAX_J@Z
+?RML_UnkFunc0@RetroEngineV5uBridge@game@app@@UEAAX_J@Z:
+    mov rax, 0140335250h
+    jmp rax
+
+PUBLIC ?REB_UnkFunc0@RetroEngineV5uBridge@game@app@@UEAAXXZ
+?REB_UnkFunc0@RetroEngineV5uBridge@game@app@@UEAAXXZ:
+    mov rax, 0140335260h
+    jmp rax
+
 PUBLIC ?GetClass@RetroEngineV5uBridge@game@app@@SAPEBVGameObjectClass@2hh@@XZ
 ?GetClass@RetroEngineV5uBridge@game@app@@SAPEBVGameObjectClass@2hh@@XZ:
     mov rax, 01403354b0h
+    jmp rax
+
+PUBLIC ?Update@RetroEngineV5uBridge@game@app@@UEAAXW4UpdatingPhase@fnd@hh@@AEBUSUpdateInfo@56@@Z
+?Update@RetroEngineV5uBridge@game@app@@UEAAXW4UpdatingPhase@fnd@hh@@AEBUSUpdateInfo@56@@Z:
+    mov rax, 01403354c0h
+    jmp rax
+
+PUBLIC ?REB_UnkFunc2@RetroEngineV5uBridge@game@app@@UEAAHXZ
+?REB_UnkFunc2@RetroEngineV5uBridge@game@app@@UEAAHXZ:
+    mov rax, 0140335850h
     jmp rax
 
 PUBLIC ?Create@RetroEngineV5uBridge@game@app@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z
@@ -5590,14 +5890,54 @@ PUBLIC ??0GOCSurfRideTexture@game@app@@QEAA@PEAVIAllocator@fnd@csl@@@Z
     mov rax, 014033ee50h
     jmp rax
 
-PUBLIC ??_DRetroEngineHUDRenderer@game@app@@QEAAXXZ
-??_DRetroEngineHUDRenderer@game@app@@QEAAXXZ:
-    mov rax, 014033ef30h
+PUBLIC ??_DGOCSurfRideTexture@game@app@@QEAAXXZ
+??_DGOCSurfRideTexture@game@app@@QEAAXXZ:
+    mov rax, 014033f110h
+    jmp rax
+
+PUBLIC ?Setup@GOCSurfRideTexture@game@app@@QEAAXIIPEBD@Z
+?Setup@GOCSurfRideTexture@game@app@@QEAAXIIPEBD@Z:
+    mov rax, 014033f350h
     jmp rax
 
 PUBLIC ?Create@GOCSurfRideTexture@game@app@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z
 ?Create@GOCSurfRideTexture@game@app@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 014033f4d0h
+    jmp rax
+
+PUBLIC ?GetRuntimeTypeInfo@GOCSurfRideTexture@game@app@@UEBAPEAXXZ
+?GetRuntimeTypeInfo@GOCSurfRideTexture@game@app@@UEBAPEAXXZ:
+    mov rax, 014033f5f0h
+    jmp rax
+
+PUBLIC ?GetTexture@GOCSurfRideTexture@game@app@@QEBA?AV?$intrusive_ptr@VTexture@needle@hh@@USRefCountAddReleaseNeedleObject@23@$00@needle@hh@@XZ
+?GetTexture@GOCSurfRideTexture@game@app@@QEBA?AV?$intrusive_ptr@VTexture@needle@hh@@USRefCountAddReleaseNeedleObject@23@$00@needle@hh@@XZ:
+    mov rax, 014033f600h
+    jmp rax
+
+PUBLIC ?Render@GOCSurfRideTexture@game@app@@UEAAXPEBVRenderableParameter@gfnd@hh@@@Z
+?Render@GOCSurfRideTexture@game@app@@UEAAXPEBVRenderableParameter@gfnd@hh@@@Z:
+    mov rax, 014033f660h
+    jmp rax
+
+PUBLIC ?UpdateUI@GOCSurfRideTexture@game@app@@QEAAXM@Z
+?UpdateUI@GOCSurfRideTexture@game@app@@QEAAXM@Z:
+    mov rax, 014033f790h
+    jmp rax
+
+PUBLIC ?Setup@GOCSurfRideTexture@game@app@@QEAAXAEBUDescription@123@@Z
+?Setup@GOCSurfRideTexture@game@app@@QEAAXAEBUDescription@123@@Z:
+    mov rax, 014033f8d0h
+    jmp rax
+
+PUBLIC ?TOUL_UnkFunc2@GOCSurfRideTexture@game@app@@UEAAXXZ
+?TOUL_UnkFunc2@GOCSurfRideTexture@game@app@@UEAAXXZ:
+    mov rax, 014033f8f0h
+    jmp rax
+
+PUBLIC ?Update@GOCSurfRideTexture@game@app@@UEAAXW4UpdatingPhase@fnd@hh@@AEBUSUpdateInfo@56@@Z
+?Update@GOCSurfRideTexture@game@app@@UEAAXW4UpdatingPhase@fnd@hh@@AEBUSUpdateInfo@56@@Z:
+    mov rax, 014033f970h
     jmp rax
 
 PUBLIC ?Create@GameIntent@game@app@@SAPEAV123@PEAVIAllocator@fnd@csl@@@Z
@@ -5982,6 +6322,26 @@ PUBLIC ?UnkFunc28@SoundPlayer@snd@hh@@UEBAHAEBVSoundHandle@23@@Z
 
 PUBLIC ?UnkFunc31@SoundPlayer@snd@hh@@UEBAHAEBVSoundHandle@23@@Z
 ?UnkFunc31@SoundPlayer@snd@hh@@UEBAHAEBVSoundHandle@23@@Z:
+    mov rax, 014034cc40h
+    jmp rax
+
+PUBLIC ?REL_UnkFunc4@RetroEngineListener@retroengine@app@@UEAAHXZ
+?REL_UnkFunc4@RetroEngineListener@retroengine@app@@UEAAHXZ:
+    mov rax, 014034cc40h
+    jmp rax
+
+PUBLIC ?REL_UnkFunc9@RetroEngineListener@retroengine@app@@UEAAHXZ
+?REL_UnkFunc9@RetroEngineListener@retroengine@app@@UEAAHXZ:
+    mov rax, 014034cc40h
+    jmp rax
+
+PUBLIC ?PlayCue@RetroEngineListener@retroengine@app@@UEAAHPEBD_J@Z
+?PlayCue@RetroEngineListener@retroengine@app@@UEAAHPEBD_J@Z:
+    mov rax, 014034cc40h
+    jmp rax
+
+PUBLIC ?PlayCue@RetroEngineListener@retroengine@app@@UEAAHPEBD@Z
+?PlayCue@RetroEngineListener@retroengine@app@@UEAAHPEBD@Z:
     mov rax, 014034cc40h
     jmp rax
 
@@ -7770,8 +8130,18 @@ PUBLIC ??_GGOCRenderTexture2d@gfx@app@@QEAAXXZ
     mov rax, 014037dbc0h
     jmp rax
 
+PUBLIC ??_DGOCRenderTexture2d@gfx@app@@QEAAXXZ
+??_DGOCRenderTexture2d@gfx@app@@QEAAXXZ:
+    mov rax, 014037dbc0h
+    jmp rax
+
 PUBLIC ??_GRenderable@GOCRenderTexture2d@gfx@app@@QEAAXXZ
 ??_GRenderable@GOCRenderTexture2d@gfx@app@@QEAAXXZ:
+    mov rax, 014037dc70h
+    jmp rax
+
+PUBLIC ??_DRenderable@GOCRenderTexture2d@gfx@app@@QEAAXXZ
+??_DRenderable@GOCRenderTexture2d@gfx@app@@QEAAXXZ:
     mov rax, 014037dc70h
     jmp rax
 
@@ -7785,9 +8155,29 @@ PUBLIC ?Create@GOCRenderTexture2d@gfx@app@@SAPEAV123@PEAVIAllocator@fnd@csl@@@Z
     mov rax, 014037dcd0h
     jmp rax
 
+PUBLIC ?GetRuntimeTypeInfo@GOCRenderTexture2d@gfx@app@@UEBAPEAXXZ
+?GetRuntimeTypeInfo@GOCRenderTexture2d@gfx@app@@UEBAPEAXXZ:
+    mov rax, 014037dd80h
+    jmp rax
+
 PUBLIC ??0Renderable@GOCRenderTexture2d@gfx@app@@QEAA@PEAVIAllocator@fnd@csl@@@Z
 ??0Renderable@GOCRenderTexture2d@gfx@app@@QEAA@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 014037dd90h
+    jmp rax
+
+PUBLIC ?OnGOCEvent@GOCRenderTexture2d@gfx@app@@UEAAXW4GOCEvent@GOComponent@game@hh@@AEAVGameObject@67@PEAX@Z
+?OnGOCEvent@GOCRenderTexture2d@gfx@app@@UEAAXW4GOCEvent@GOComponent@game@hh@@AEAVGameObject@67@PEAX@Z:
+    mov rax, 014037dd90h
+    jmp rax
+
+PUBLIC ?Render@Renderable@GOCRenderTexture2d@gfx@app@@UEAAXPEBVRenderableParameter@gfnd@hh@@@Z
+?Render@Renderable@GOCRenderTexture2d@gfx@app@@UEAAXPEBVRenderableParameter@gfnd@hh@@@Z:
+    mov rax, 014037dfd0h
+    jmp rax
+
+PUBLIC ?Setup@GOCRenderTexture2d@gfx@app@@QEAAXAEBUDescription@123@@Z
+?Setup@GOCRenderTexture2d@gfx@app@@QEAAXAEBUDescription@123@@Z:
+    mov rax, 014037e140h
     jmp rax
 
 PUBLIC ?GetClass@GOCRenderTexture2d@gfx@app@@SAPEBVGOComponentClass@game@hh@@XZ
@@ -8053,6 +8443,16 @@ PUBLIC ??_DObjTornadoInfo@app@@QEAAXXZ
 PUBLIC ??_DObjValkyneInfo@app@@QEAAXXZ
 ??_DObjValkyneInfo@app@@QEAAXXZ:
     mov rax, 0140383e40h
+    jmp rax
+
+PUBLIC ?UnkFunc21@RetroEngineBase@retroengine@app@@UEAAPEBDXZ
+?UnkFunc21@RetroEngineBase@retroengine@app@@UEAAPEBDXZ:
+    mov rax, 0140384500h
+    jmp rax
+
+PUBLIC ?GetProjectFolderPath@RetroEngineBase@retroengine@app@@UEAAPEBDXZ
+?GetProjectFolderPath@RetroEngineBase@retroengine@app@@UEAAPEBDXZ:
+    mov rax, 0140384500h
     jmp rax
 
 PUBLIC ??0ObjGroundBase@app@@QEAA@PEAVIAllocator@fnd@csl@@@Z
@@ -9550,6 +9950,36 @@ PUBLIC ??_GRetroEngineBase@retroengine@app@@QEAAXXZ
     mov rax, 01403a1bb0h
     jmp rax
 
+PUBLIC ??_DRetroEngineBase@retroengine@app@@QEAAXXZ
+??_DRetroEngineBase@retroengine@app@@QEAAXXZ:
+    mov rax, 01403a1bb0h
+    jmp rax
+
+PUBLIC ?UnkFunc4@RetroEngineBase@retroengine@app@@UEAA_J_J0000@Z
+?UnkFunc4@RetroEngineBase@retroengine@app@@UEAA_J_J0000@Z:
+    mov rax, 01403a2990h
+    jmp rax
+
+PUBLIC ?GetRenderImage@RetroEngineBase@retroengine@app@@UEAAPEAXAEAI0_J11@Z
+?GetRenderImage@RetroEngineBase@retroengine@app@@UEAAPEAXAEAI0_J11@Z:
+    mov rax, 01403a2990h
+    jmp rax
+
+PUBLIC ?GetRenderImage@RetroEngineBase@retroengine@app@@UEAAPEAXAEAI0_J10@Z
+?GetRenderImage@RetroEngineBase@retroengine@app@@UEAAPEAXAEAI0_J10@Z:
+    mov rax, 01403a2990h
+    jmp rax
+
+PUBLIC ?GetRenderImage@RetroEngineBase@retroengine@app@@UEAAPEADAEAI0_J10@Z
+?GetRenderImage@RetroEngineBase@retroengine@app@@UEAAPEADAEAI0_J10@Z:
+    mov rax, 01403a2990h
+    jmp rax
+
+PUBLIC ?UnkFunc16@RetroEngineBase@retroengine@app@@UEAADXZ
+?UnkFunc16@RetroEngineBase@retroengine@app@@UEAADXZ:
+    mov rax, 01403a2c70h
+    jmp rax
+
 PUBLIC ?Setup@DvElementChangeTimeScale@dv@app@@UEAAXPEAX@Z
 ?Setup@DvElementChangeTimeScale@dv@app@@UEAAXPEAX@Z:
     mov rax, 01403a35a0h
@@ -9568,6 +9998,36 @@ PUBLIC ?Update@DvElementChangeTimeScale@dv@app@@UEAAXHPEAVTransform@math@csl@@@Z
 PUBLIC ?Update@DvElementChangeTimeScale@dv@app@@UEAAXHAEAVTransform@math@csl@@@Z
 ?Update@DvElementChangeTimeScale@dv@app@@UEAAXHAEAVTransform@math@csl@@@Z:
     mov rax, 01403a35a0h
+    jmp rax
+
+PUBLIC ?UnkFunc15@RetroEngineBase@retroengine@app@@UEAAXD@Z
+?UnkFunc15@RetroEngineBase@retroengine@app@@UEAAXD@Z:
+    mov rax, 01403a3f40h
+    jmp rax
+
+PUBLIC ?UnkFunc3@RetroEngineBase@retroengine@app@@UEAA_JI_J@Z
+?UnkFunc3@RetroEngineBase@retroengine@app@@UEAA_JI_J@Z:
+    mov rax, 01403a3f60h
+    jmp rax
+
+PUBLIC ?UnkFunc0@RetroEngineBase@retroengine@app@@UEAA_JPEBD@Z
+?UnkFunc0@RetroEngineBase@retroengine@app@@UEAA_JPEBD@Z:
+    mov rax, 01403a4120h
+    jmp rax
+
+PUBLIC ?UnkFunc1@RetroEngineBase@retroengine@app@@UEAA_NXZ
+?UnkFunc1@RetroEngineBase@retroengine@app@@UEAA_NXZ:
+    mov rax, 01403a4680h
+    jmp rax
+
+PUBLIC ??0RetroEngineListener@retroengine@app@@QEAA@XZ
+??0RetroEngineListener@retroengine@app@@QEAA@XZ:
+    mov rax, 01403a4bf0h
+    jmp rax
+
+PUBLIC ?REL_UnkFunc11@RetroEngineListener@retroengine@app@@UEAA_NPEAH0@Z
+?REL_UnkFunc11@RetroEngineListener@retroengine@app@@UEAA_NPEAH0@Z:
+    mov rax, 01403a4c80h
     jmp rax
 
 PUBLIC ??0RetroEngineV5u@retroenginev5u@app@@QEAA@PEAVIAllocator@fnd@csl@@@Z
@@ -9590,6 +10050,46 @@ PUBLIC ??_GSoundDirector@snd@app@@QEAAXXZ
     mov rax, 01403aee30h
     jmp rax
 
+PUBLIC ??_DSoundDirector@snd@app@@QEAAXXZ
+??_DSoundDirector@snd@app@@QEAAXXZ:
+    mov rax, 01403aee30h
+    jmp rax
+
+PUBLIC ?GameServiceRemovedCallback@SoundDirector@snd@app@@UEAAXPEAVGameService@game@hh@@@Z
+?GameServiceRemovedCallback@SoundDirector@snd@app@@UEAAXPEAVGameService@game@hh@@@Z:
+    mov rax, 01403af190h
+    jmp rax
+
+PUBLIC ?GetRuntimeTypeInfo@SoundDirector@snd@app@@UEBAPEAXXZ
+?GetRuntimeTypeInfo@SoundDirector@snd@app@@UEBAPEAXXZ:
+    mov rax, 01403af1a0h
+    jmp rax
+
+PUBLIC ?UpdateCallback@SoundDirector@snd@app@@UEAAXPEAVGameManager@game@hh@@AEBUGameStepInfo@56@@Z
+?UpdateCallback@SoundDirector@snd@app@@UEAAXPEAVGameManager@game@hh@@AEBUGameStepInfo@56@@Z:
+    mov rax, 01403af1b0h
+    jmp rax
+
+PUBLIC ?OnAddedToGame@SoundDirector@snd@app@@UEAAXXZ
+?OnAddedToGame@SoundDirector@snd@app@@UEAAXXZ:
+    mov rax, 01403af500h
+    jmp rax
+
+PUBLIC ?OnRemovedFromGame@SoundDirector@snd@app@@UEAAXXZ
+?OnRemovedFromGame@SoundDirector@snd@app@@UEAAXXZ:
+    mov rax, 01403af560h
+    jmp rax
+
+PUBLIC ?PlayBgm@SoundDirector@snd@app@@QEAA?AVSoundHandle@2hh@@PEBDMH@Z
+?PlayBgm@SoundDirector@snd@app@@QEAA?AVSoundHandle@2hh@@PEBDMH@Z:
+    mov rax, 01403af5a0h
+    jmp rax
+
+PUBLIC ?ProcessMessage@SoundDirector@snd@app@@UEAA_NAEAVMessage@fnd@hh@@@Z
+?ProcessMessage@SoundDirector@snd@app@@UEAA_NAEAVMessage@fnd@hh@@@Z:
+    mov rax, 01403af650h
+    jmp rax
+
 PUBLIC ?Create@SoundDirector@snd@app@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z
 ?Create@SoundDirector@snd@app@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 01403af6b0h
@@ -9597,11 +10097,6 @@ PUBLIC ?Create@SoundDirector@snd@app@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z
 
 PUBLIC ?GetClass@SoundDirector@snd@app@@SAPEBVGameServiceClass@game@hh@@XZ
 ?GetClass@SoundDirector@snd@app@@SAPEBVGameServiceClass@game@hh@@XZ:
-    mov rax, 01403af6f0h
-    jmp rax
-
-PUBLIC ?GetClass@GOCCollider@physics@hh@@SAPEBVGOComponentClass@game@3@XZ
-?GetClass@GOCCollider@physics@hh@@SAPEBVGOComponentClass@game@3@XZ:
     mov rax, 01403af6f0h
     jmp rax
 
@@ -10333,6 +10828,36 @@ PUBLIC ?Create@DeviceDisconnectionManager@ui@app@@SAPEAV123@PEAVIAllocator@fnd@c
 PUBLIC ?GetClass@DeviceDisconnectionManager@ui@app@@SAPEBVGameServiceClass@game@hh@@XZ
 ?GetClass@DeviceDisconnectionManager@ui@app@@SAPEBVGameServiceClass@game@hh@@XZ:
     mov rax, 01403d22e0h
+    jmp rax
+
+PUBLIC ??_DUIGameFame@ui@app@@QEAAXXZ
+??_DUIGameFame@ui@app@@QEAAXXZ:
+    mov rax, 01403d22f0h
+    jmp rax
+
+PUBLIC ?AddCallback@UIGameFame@ui@app@@UEAAXPEAVGameManager@game@hh@@@Z
+?AddCallback@UIGameFame@ui@app@@UEAAXPEAVGameManager@game@hh@@@Z:
+    mov rax, 01403d2350h
+    jmp rax
+
+PUBLIC ?SetupController@UIGameFame@ui@app@@QEAAXW4Type@123@@Z
+?SetupController@UIGameFame@ui@app@@QEAAXW4Type@123@@Z:
+    mov rax, 01403d2420h
+    jmp rax
+
+PUBLIC ?UpdateController@UIGameFame@ui@app@@QEAAXXZ
+?UpdateController@UIGameFame@ui@app@@QEAAXXZ:
+    mov rax, 01403d2420h
+    jmp rax
+
+PUBLIC ?SetTexture@UIGameFame@ui@app@@QEAAXPEAVResTexture@gfnd@hh@@@Z
+?SetTexture@UIGameFame@ui@app@@QEAAXPEAVResTexture@gfnd@hh@@@Z:
+    mov rax, 01403d25d0h
+    jmp rax
+
+PUBLIC ?Setup@UIGameFame@ui@app@@QEAAXAEBUDescription@123@@Z
+?Setup@UIGameFame@ui@app@@QEAAXAEBUDescription@123@@Z:
+    mov rax, 01403d2610h
     jmp rax
 
 PUBLIC ?GetClass@UIGameFame@ui@app@@SAPEBVGameObjectClass@game@hh@@XZ
@@ -13010,6 +13535,21 @@ PUBLIC ?CreateLayerController@GOCSprite@ui@hh@@QEAAPEAVLayerController@23@PEBD0G
     mov rax, 014047b3e0h
     jmp rax
 
+PUBLIC ?GetProject@GOCSprite@ui@hh@@QEAAPEAVProject@SurfRide@@XZ
+?GetProject@GOCSprite@ui@hh@@QEAAPEAVProject@SurfRide@@XZ:
+    mov rax, 014047b7f0h
+    jmp rax
+
+PUBLIC ?GetRuntimeTypeInfo@GOCSprite@ui@hh@@UEBAPEAXXZ
+?GetRuntimeTypeInfo@GOCSprite@ui@hh@@UEBAPEAXXZ:
+    mov rax, 014047b810h
+    jmp rax
+
+PUBLIC ?OnGOCEvent@GOCSprite@ui@hh@@UEAAXW4GOCEvent@GOComponent@game@3@AEAVGameObject@63@PEAX@Z
+?OnGOCEvent@GOCSprite@ui@hh@@UEAAXW4GOCEvent@GOComponent@game@3@AEAVGameObject@63@PEAX@Z:
+    mov rax, 014047b880h
+    jmp rax
+
 PUBLIC ?Render@Renderable@GOCSprite@ui@hh@@UEAAXPEBVRenderableParameter@gfnd@4@@Z
 ?Render@Renderable@GOCSprite@ui@hh@@UEAAXPEBVRenderableParameter@gfnd@4@@Z:
     mov rax, 014047c3a0h
@@ -13235,11 +13775,6 @@ PUBLIC ??_DUITextElement@ui@hh@@QEAAXXZ
     mov rax, 01404831e0h
     jmp rax
 
-PUBLIC ??_DTextObjectUpdaterListener@ui@hh@@QEAAXXZ
-??_DTextObjectUpdaterListener@ui@hh@@QEAAXXZ:
-    mov rax, 01404831e0h
-    jmp rax
-
 PUBLIC ?SetText@UITextElement@ui@hh@@QEAAXPEBDI@Z
 ?SetText@UITextElement@ui@hh@@QEAAXPEBDI@Z:
     mov rax, 0140483340h
@@ -13405,9 +13940,24 @@ PUBLIC ?GetTypeInfo@ResSurfRideProject@resources@heur@@SAPEBUResourceTypeInfo@fn
     mov rax, 014048f480h
     jmp rax
 
+PUBLIC ?GetTypeInfo@ResSurfRideProject@ui@hh@@SAPEBUResourceTypeInfo@fnd@3@XZ
+?GetTypeInfo@ResSurfRideProject@ui@hh@@SAPEBUResourceTypeInfo@fnd@3@XZ:
+    mov rax, 014048f480h
+    jmp rax
+
 PUBLIC ?Reload@ResSurfRideProject@ui@hh@@UEAAXPEAX_K@Z
 ?Reload@ResSurfRideProject@ui@hh@@UEAAXPEAX_K@Z:
     mov rax, 014048f5c0h
+    jmp rax
+
+PUBLIC ?Resolve@ResSurfRideProject@ui@hh@@AEAAXAEAVResourceResolver@fnd@3@_N@Z
+?Resolve@ResSurfRideProject@ui@hh@@AEAAXAEAVResourceResolver@fnd@3@_N@Z:
+    mov rax, 014048f8d0h
+    jmp rax
+
+PUBLIC ?Resolve@ResSurfRideProject@ui@hh@@UEAAXAEAVResourceResolver@fnd@3@@Z
+?Resolve@ResSurfRideProject@ui@hh@@UEAAXAEAVResourceResolver@fnd@3@@Z:
+    mov rax, 014048fd00h
     jmp rax
 
 PUBLIC ?SetText@TextObjectUpdater@ui@hh@@QEAAXPEBDI@Z
@@ -14210,18 +14760,13 @@ PUBLIC ?IsAisac@SoundHandle@snd@hh@@QEBA_NXZ
     mov rax, 01404c2400h
     jmp rax
 
-PUBLIC ?IsPlay@SoundHandle@snd@hh@@QEBA_NXZ
-?IsPlay@SoundHandle@snd@hh@@QEBA_NXZ:
-    mov rax, 01404c2440h
-    jmp rax
-
-PUBLIC ?IsLoop@SoundHandle@snd@hh@@QEBA_NXZ
-?IsLoop@SoundHandle@snd@hh@@QEBA_NXZ:
-    mov rax, 01404c2480h
-    jmp rax
-
 PUBLIC ??_DUICredit@ui@app@@QEAAXXZ
 ??_DUICredit@ui@app@@QEAAXXZ:
+    mov rax, 01404c24c0h
+    jmp rax
+
+PUBLIC ?IsPlay@SoundHandle@snd@hh@@QEBA_NXZ
+?IsPlay@SoundHandle@snd@hh@@QEBA_NXZ:
     mov rax, 01404c24c0h
     jmp rax
 
@@ -14263,6 +14808,11 @@ PUBLIC ?StopImm@SoundHandle@snd@hh@@QEAAXXZ
 PUBLIC ?CreateSoundHandle3D@GOCSound@snd@hh@@QEAA?AVSoundHandle@23@IPEBDAEBUSoundFollowFrameInfo@23@AEBUSoundParam@23@@Z
 ?CreateSoundHandle3D@GOCSound@snd@hh@@QEAA?AVSoundHandle@23@IPEBDAEBUSoundFollowFrameInfo@23@AEBUSoundParam@23@@Z:
     mov rax, 01404c2ae0h
+    jmp rax
+
+PUBLIC ?CreateSoundHandle@GOCSound@snd@hh@@QEAA?AVSoundHandle@23@IPEBDAEBUSoundParam@23@@Z
+?CreateSoundHandle@GOCSound@snd@hh@@QEAA?AVSoundHandle@23@IPEBDAEBUSoundParam@23@@Z:
+    mov rax, 01404c2d50h
     jmp rax
 
 PUBLIC ?OnGOCEvent@GOCSound@snd@hh@@UEAAXW4GOCEvent@GOComponent@game@3@AEAVGameObject@63@PEAX@Z
@@ -19280,6 +19830,11 @@ PUBLIC ?SendMessageImmToGameObject@GameObject@game@hh@@IEAA_NAEBV?$Handle@VGameO
     mov rax, 01405c77b0h
     jmp rax
 
+PUBLIC ?SetUpdateFlag@GameObject@game@hh@@IEAAXW4UpdatingPhase@fnd@3@_N@Z
+?SetUpdateFlag@GameObject@game@hh@@IEAAXW4UpdatingPhase@fnd@3@_N@Z:
+    mov rax, 01405c78c0h
+    jmp rax
+
 PUBLIC ?UpdateAsync@GameObject@game@hh@@UEAAXW4UpdatingPhase@fnd@3@AEBUSUpdateInfo@53@PEAX@Z
 ?UpdateAsync@GameObject@game@hh@@UEAAXW4UpdatingPhase@fnd@3@AEBUSUpdateInfo@53@PEAX@Z:
     mov rax, 01405c7970h
@@ -19483,11 +20038,6 @@ PUBLIC ?GetService@GOComponent@game@hh@@QEBAPEAVGameService@23@PEBVGameServiceCl
 PUBLIC ?CreateComponent@GameObject@game@hh@@QEAAPEAVGOComponent@23@PEBVGOComponentClass@23@@Z
 ?CreateComponent@GameObject@game@hh@@QEAAPEAVGOComponent@23@PEBVGOComponentClass@23@@Z:
     mov rax, 01405cacb0h
-    jmp rax
-
-PUBLIC ?SetUpdateFlag@GameObject@game@hh@@IEAAXW4UpdatingPhase@fnd@3@_N@Z
-?SetUpdateFlag@GameObject@game@hh@@IEAAXW4UpdatingPhase@fnd@3@_N@Z:
-    mov rax, 01405cad30h
     jmp rax
 
 PUBLIC ?SetFlag@PlayerVisual@player@app@@QEAAXW4Flag@123@_N@Z
@@ -23985,11 +24535,6 @@ PUBLIC ?Construct@ElectricLineConnectData@rfl@heur@@CAXPEAU123@PEAVIAllocator@fn
     mov rax, 01406ebe1eh
     jmp rax
 
-PUBLIC ?PlayBgm@SoundDirector@snd@app@@QEAAXAEBUPlayBgmInfo@123@@Z
-?PlayBgm@SoundDirector@snd@app@@QEAAXAEBUPlayBgmInfo@123@@Z:
-    mov rax, 014072d2f0h
-    jmp rax
-
 PUBLIC ?Construct@PlayStatsData@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z
 ?Construct@PlayStatsData@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 01407314e4h
@@ -25172,11 +25717,6 @@ PUBLIC ??_DUIManualMenu@ui@app@@QEAAXXZ
 
 PUBLIC ??_DMyLightResourceViewer@app@@QEAAXXZ
 ??_DMyLightResourceViewer@app@@QEAAXXZ:
-    mov rax, 0140779e30h
-    jmp rax
-
-PUBLIC ??_DRetroEngineV5uBridge@game@app@@QEAAXXZ
-??_DRetroEngineV5uBridge@game@app@@QEAAXXZ:
     mov rax, 0140779e30h
     jmp rax
 
@@ -30860,11 +31400,6 @@ PUBLIC ??_DGameGearRenderComponent@gamegear@game@app@@QEAAXXZ
     mov rax, 0140921040h
     jmp rax
 
-PUBLIC ??_DGOCRenderTexture2d@gfx@app@@QEAAXXZ
-??_DGOCRenderTexture2d@gfx@app@@QEAAXXZ:
-    mov rax, 0140921040h
-    jmp rax
-
 PUBLIC ?Release@NeedleRefcountObject@needle@hh@@IEAAXXZ
 ?Release@NeedleRefcountObject@needle@hh@@IEAAXXZ:
     mov rax, 0140921040h
@@ -33235,9 +33770,19 @@ PUBLIC ?Free@ReferencedObject@SurfRide@@QEAAXXZ
     mov rax, 0140986f10h
     jmp rax
 
+PUBLIC ?ApplyMemoryImageToProject@SurfRide@@YAPEAVProject@1@PEAX_N@Z
+?ApplyMemoryImageToProject@SurfRide@@YAPEAVProject@1@PEAX_N@Z:
+    mov rax, 0140986ff0h
+    jmp rax
+
 PUBLIC ?GetScreenResolution@SurfRide@@YA?AUSrScreenResolution@1@XZ
 ?GetScreenResolution@SurfRide@@YA?AUSrScreenResolution@1@XZ:
     mov rax, 01409870c0h
+    jmp rax
+
+PUBLIC ?Next@LayerIterator@SurfRide@@QEAAXXZ
+?Next@LayerIterator@SurfRide@@QEAAXXZ:
+    mov rax, 01409871c0h
     jmp rax
 
 PUBLIC ?GetType@CastIterator@SurfRide@@QEBA?AW4Type@SRS_CASTNODE@2@XZ
@@ -37850,6 +38395,11 @@ PUBLIC ?Render@Renderable@gfnd@hh@@UEAAXPEBVRenderableParameter@23@@Z
     mov rax, 0140a4bb78h
     jmp rax
 
+PUBLIC ?Render@Listener@GOCRenderTexture2d@gfx@app@@UEAAXPEBVRenderableParameter@gfnd@hh@@@Z
+?Render@Listener@GOCRenderTexture2d@gfx@app@@UEAAXPEBVRenderableParameter@gfnd@hh@@@Z:
+    mov rax, 0140a4bb78h
+    jmp rax
+
 PUBLIC ?IsValidToWrite@SConstantData@SParameterBuffer@ImplDX11@needle@hh@@QEAA_NPEAXI@Z
 ?IsValidToWrite@SConstantData@SParameterBuffer@ImplDX11@needle@hh@@QEAA_NPEAXI@Z:
     mov rax, 0140a4c3e0h
@@ -39925,6 +40475,11 @@ PUBLIC ?typeInfo@ResSurfRideProject@resources@heur@@0UResourceTypeInfo@fnd@hh@@B
     mov rax, 0140d71378h
     jmp rax
 
+PUBLIC ?typeInfo@ResSurfRideProject@ui@hh@@0UResourceTypeInfo@fnd@3@B
+?typeInfo@ResSurfRideProject@ui@hh@@0UResourceTypeInfo@fnd@3@B:
+    mov rax, 0140d71378h
+    jmp rax
+
 PUBLIC ?classId@ResSurfRideProject@resources@heur@@0PEBXEB
 ?classId@ResSurfRideProject@resources@heur@@0PEBXEB:
     mov rax, 0140d71398h
@@ -40943,6 +41498,16 @@ PUBLIC ?typeInfo@ResVibration@resources@heur@@0UResourceTypeInfo@fnd@hh@@B
 PUBLIC ?classId@ResVibration@resources@heur@@0PEBXEB
 ?classId@ResVibration@resources@heur@@0PEBXEB:
     mov rax, 0140e3ce60h
+    jmp rax
+
+PUBLIC ?REL_UnkFunc19@RetroEngineBridge@game@app@@UEAAXXZ
+?REL_UnkFunc19@RetroEngineBridge@game@app@@UEAAXXZ:
+    mov rax, 014278da88h
+    jmp rax
+
+PUBLIC ?REL_UnkFunc19@RetroEngineListener@retroengine@app@@UEAAXXZ
+?REL_UnkFunc19@RetroEngineListener@retroengine@app@@UEAAXXZ:
+    mov rax, 014279a7e8h
     jmp rax
 
 PUBLIC ?gameObjectClass@GameGearEmulator@gamegear@game@app@@0VGameObjectClass@3hh@@B
@@ -43340,11 +43905,6 @@ PUBLIC ?classId@GOCRenderTexture2d@gfx@app@@0PEBXEB
     mov rax, 014287c188h
     jmp rax
 
-PUBLIC ?componentClass@GOCRenderTexture2d@gfx@app@@0VGOComponentClass@game@hh@@B
-?componentClass@GOCRenderTexture2d@gfx@app@@0VGOComponentClass@game@hh@@B:
-    mov rax, 014287c190h
-    jmp rax
-
 PUBLIC ?classId@GOCMyCameraDevice@ObjCamera@app@@0PEBXEB
 ?classId@GOCMyCameraDevice@ObjCamera@app@@0PEBXEB:
     mov rax, 014287c450h
@@ -43898,6 +44458,11 @@ PUBLIC ?classId@GOCHsm2@gocs@heur@@0PEBXEB
 PUBLIC ?componentClass@GOCHsm2@gocs@heur@@0VGOComponentClass@game@hh@@B
 ?componentClass@GOCHsm2@gocs@heur@@0VGOComponentClass@game@hh@@B:
     mov rax, 0142882d20h
+    jmp rax
+
+PUBLIC ?componentClass@GOCSprite@ui@hh@@0VGOComponentClass@game@3@B
+?componentClass@GOCSprite@ui@hh@@0VGOComponentClass@game@3@B:
+    mov rax, 0142882de0h
     jmp rax
 
 PUBLIC ?classId@GOCUIComposition@gocs@heur@@0PEBXEB
@@ -45087,11 +45652,6 @@ PUBLIC ?instance@?$HandleManager@VMessenger@fnd@hh@@@fnd@hh@@2PEAV123@EA
 
 PUBLIC ?instance@?$HandleManager@VGOComponent@game@hh@@@fnd@hh@@2PEAV123@EA
 ?instance@?$HandleManager@VGOComponent@game@hh@@@fnd@hh@@2PEAV123@EA:
-    mov rax, 0143fba6b8h
-    jmp rax
-
-PUBLIC ?handleManager@GameObjectSystem@game@hh@@2PEAVHandleManager@fnd@3@EA
-?handleManager@GameObjectSystem@game@hh@@2PEAVHandleManager@fnd@3@EA:
     mov rax, 0143fba6b8h
     jmp rax
 
@@ -46695,6 +47255,16 @@ PUBLIC ?gameServiceClass@AppResourceManager@fnd@app@@0VGameServiceClass@game@hh@
     mov rax, 0143fbf5b0h
     jmp rax
 
+PUBLIC ?instance@?$HandleManager@VSoundPlaybackObject@snd@hh@@@fnd@hh@@2PEAV123@EA
+?instance@?$HandleManager@VSoundPlaybackObject@snd@hh@@@fnd@hh@@2PEAV123@EA:
+    mov rax, 0143fbf990h
+    jmp rax
+
+PUBLIC ?instance@RetroEngineHUDRenderer@game@app@@2PEAV123@EA
+?instance@RetroEngineHUDRenderer@game@app@@2PEAV123@EA:
+    mov rax, 0143fbf998h
+    jmp rax
+
 PUBLIC ?gameServiceClass@ScreenFadeManager@game@app@@0VGameServiceClass@2hh@@B
 ?gameServiceClass@ScreenFadeManager@game@app@@0VGameServiceClass@2hh@@B:
     mov rax, 0143fbf9b8h
@@ -46748,6 +47318,11 @@ PUBLIC ?gameServiceClass@AppRankingManager@ranking@app@@0VGameServiceClass@game@
 PUBLIC ?gameServiceClass@RankingDbgData@ranking@app@@0VGameServiceClass@game@hh@@B
 ?gameServiceClass@RankingDbgData@ranking@app@@0VGameServiceClass@game@hh@@B:
     mov rax, 0143fbffa8h
+    jmp rax
+
+PUBLIC ?instance@RetroEngineBase@retroengine@app@@2PEAV123@EA
+?instance@RetroEngineBase@retroengine@app@@2PEAV123@EA:
+    mov rax, 0143fc0110h
     jmp rax
 
 PUBLIC ?instance@ViewerManager@dbg@hh@@2PEAV123@EA
@@ -47850,6 +48425,26 @@ PUBLIC ??_DGOCCamera@gocs@heur@@QEAAXXZ
     mov rax, 0147dc6770h
     jmp rax
 
+PUBLIC ??_DGOCSprite@ui@hh@@QEAAXXZ
+??_DGOCSprite@ui@hh@@QEAAXXZ:
+    mov rax, 0148041070h
+    jmp rax
+
+PUBLIC ??_DRenderable@GOCSprite@ui@hh@@QEAAXXZ
+??_DRenderable@GOCSprite@ui@hh@@QEAAXXZ:
+    mov rax, 01480493c0h
+    jmp rax
+
+PUBLIC ?Create@GOCSprite@ui@hh@@CAPEAVGOComponent@game@3@PEAVIAllocator@fnd@csl@@@Z
+?Create@GOCSprite@ui@hh@@CAPEAVGOComponent@game@3@PEAVIAllocator@fnd@csl@@@Z:
+    mov rax, 01480b6ac0h
+    jmp rax
+
+PUBLIC ?Setup@GOCSprite@ui@hh@@QEAAXAEBUSetupInfo@123@@Z
+?Setup@GOCSprite@ui@hh@@QEAAXAEBUSetupInfo@123@@Z:
+    mov rax, 014814f3e0h
+    jmp rax
+
 PUBLIC ?DoSomethingWithUnk7@UIElement@ui@hh@@UEAAXAEBUUnk1@123@@Z
 ?DoSomethingWithUnk7@UIElement@ui@hh@@UEAAXAEBUUnk1@123@@Z:
     mov rax, 01481cfbb0h
@@ -47890,6 +48485,11 @@ PUBLIC ??_GUIManager@services@heur@@QEAAXXZ
     mov rax, 0148725900h
     jmp rax
 
+PUBLIC ?SetupSurfRideProject@UIManager@ui@hh@@QEAAPEAVProject@SurfRide@@PEAVResSurfRideProject@23@PEAVIAllocator@fnd@csl@@@Z
+?SetupSurfRideProject@UIManager@ui@hh@@QEAAPEAVProject@SurfRide@@PEAVResSurfRideProject@23@PEAVIAllocator@fnd@csl@@@Z:
+    mov rax, 0148760940h
+    jmp rax
+
 PUBLIC ??_D?$Interpolator@UFxEffectParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ
 ??_D?$Interpolator@UFxEffectParameter@needle@hh@@@FxParamManager@gfx@app@@QEAAXXZ:
     mov rax, 014891f23bh
@@ -47905,9 +48505,29 @@ PUBLIC ?Create@ResSurfRideProject@resources@heur@@SAPEAV123@PEAVIAllocator@fnd@c
     mov rax, 01489a39f0h
     jmp rax
 
+PUBLIC ?Create@ResSurfRideProject@ui@hh@@CAPEAVManagedResource@fnd@3@PEAVIAllocator@5csl@@@Z
+?Create@ResSurfRideProject@ui@hh@@CAPEAVManagedResource@fnd@3@PEAVIAllocator@5csl@@@Z:
+    mov rax, 01489a39f0h
+    jmp rax
+
 PUBLIC ??_GResSurfRideProject@resources@heur@@QEAAXXZ
 ??_GResSurfRideProject@resources@heur@@QEAAXXZ:
     mov rax, 01489a65e0h
+    jmp rax
+
+PUBLIC ??_DResSurfRideProject@ui@hh@@QEAAXXZ
+??_DResSurfRideProject@ui@hh@@QEAAXXZ:
+    mov rax, 01489a65e0h
+    jmp rax
+
+PUBLIC ?Load@ResSurfRideProject@ui@hh@@UEAAXPEAX_K@Z
+?Load@ResSurfRideProject@ui@hh@@UEAAXPEAX_K@Z:
+    mov rax, 01489c4140h
+    jmp rax
+
+PUBLIC ?Unload@ResSurfRideProject@ui@hh@@UEAAXXZ
+?Unload@ResSurfRideProject@ui@hh@@UEAAXXZ:
+    mov rax, 0148a0d5f0h
     jmp rax
 
 PUBLIC ?Construct@DecoTechParam@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z
@@ -47925,6 +48545,21 @@ PUBLIC ?TL_UnkFunc1@TextObject@ui@hh@@UEAA_NPEAX0@Z
     mov rax, 0148ff0ec0h
     jmp rax
 
+PUBLIC ??0SurfRideTextureDataMIRAGE@surfride@ui@hh@@QEAA@IPEAVIAllocator@fnd@csl@@@Z
+??0SurfRideTextureDataMIRAGE@surfride@ui@hh@@QEAA@IPEAVIAllocator@fnd@csl@@@Z:
+    mov rax, 01490d3660h
+    jmp rax
+
+PUBLIC ??_DSurfRideTextureDataMIRAGE@surfride@ui@hh@@QEAAXXZ
+??_DSurfRideTextureDataMIRAGE@surfride@ui@hh@@QEAAXXZ:
+    mov rax, 01490e5ab0h
+    jmp rax
+
+PUBLIC ?CreateInstance@SurfRideTextureDataMIRAGE@surfride@ui@hh@@QEAAPEAV1234@PEAVIAllocator@fnd@csl@@@Z
+?CreateInstance@SurfRideTextureDataMIRAGE@surfride@ui@hh@@QEAAPEAV1234@PEAVIAllocator@fnd@csl@@@Z:
+    mov rax, 01490fc200h
+    jmp rax
+
 PUBLIC ??_GGOCUICollider@gocs@heur@@QEAAXXZ
 ??_GGOCUICollider@gocs@heur@@QEAAXXZ:
     mov rax, 01491d7c50h
@@ -47938,6 +48573,16 @@ PUBLIC ?Create@GOCUICollider@gocs@heur@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z
 PUBLIC ?Create@GOCUICollider@gocs@heur@@SAPEAV123@PEAVIAllocator@fnd@csl@@@Z
 ?Create@GOCUICollider@gocs@heur@@SAPEAV123@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 01491dcbc0h
+    jmp rax
+
+PUBLIC ??0SurfRideProjectContext@ui@hh@@QEAA@PEAVIAllocator@fnd@csl@@@Z
+??0SurfRideProjectContext@ui@hh@@QEAA@PEAVIAllocator@fnd@csl@@@Z:
+    mov rax, 01492c2ce0h
+    jmp rax
+
+PUBLIC ??_DSurfRideProjectContext@ui@hh@@QEAAXXZ
+??_DSurfRideProjectContext@ui@hh@@QEAAXXZ:
+    mov rax, 0149303c00h
     jmp rax
 
 PUBLIC ?OnGOCEvent@GOCUIEffect@ui@hh@@UEAAXW4GOCEvent@GOComponent@game@3@AEAVGameObject@63@PEAX@Z
@@ -47955,8 +48600,18 @@ PUBLIC ??_DAppTextListener@text@app@@QEAAXXZ
     mov rax, 0149ce0360h
     jmp rax
 
-PUBLIC ??_DRetroEngineBridge@game@app@@QEAAXXZ
-??_DRetroEngineBridge@game@app@@QEAAXXZ:
+PUBLIC ?Play@SoundManager@snd@hh@@QEAA?AVSoundHandle@23@IPEBDAEBUSoundParam@23@@Z
+?Play@SoundManager@snd@hh@@QEAA?AVSoundHandle@23@IPEBDAEBUSoundParam@23@@Z:
+    mov rax, 014a3286e0h
+    jmp rax
+
+PUBLIC ?SetVolume@SoundHandle@snd@hh@@QEAAXM@Z
+?SetVolume@SoundHandle@snd@hh@@QEAAXM@Z:
+    mov rax, 014a3824e0h
+    jmp rax
+
+PUBLIC ?Stop@SoundHandle@snd@hh@@QEAAXM@Z
+?Stop@SoundHandle@snd@hh@@QEAAXM@Z:
     mov rax, 014a3d0310h
     jmp rax
 
@@ -48038,6 +48693,11 @@ PUBLIC ??0Impl@RenderManager@gfx@hh@@QEAA@PEAVIAllocator@fnd@csl@@PEAV123@@Z
 PUBLIC ??_DImpl@RenderManager@gfx@hh@@QEAAXXZ
 ??_DImpl@RenderManager@gfx@hh@@QEAAXXZ:
     mov rax, 014ac5dc80h
+    jmp rax
+
+PUBLIC ?AddListener@RenderManager@gfx@hh@@QEAAXPEAVListener@123@@Z
+?AddListener@RenderManager@gfx@hh@@QEAAXPEAVListener@123@@Z:
+    mov rax, 014acb3b00h
     jmp rax
 
 PUBLIC ?Create@RenderManager@gfx@hh@@SAPEAV123@PEAVIAllocator@fnd@csl@@@Z
@@ -48253,6 +48913,11 @@ PUBLIC ?SetData@DvElementBase@dv@hh@@UEAAXPEAX@Z
 PUBLIC ?Kill@GameObject@game@hh@@QEAAXXZ
 ?Kill@GameObject@game@hh@@QEAAXXZ:
     mov rax, 014c216510h
+    jmp rax
+
+PUBLIC ?SetLayer@GameObject@game@hh@@IEAAXD@Z
+?SetLayer@GameObject@game@hh@@IEAAXD@Z:
+    mov rax, 014c258500h
     jmp rax
 
 PUBLIC ??_DGameManager@game@hh@@QEAAXXZ
@@ -48845,11 +49510,6 @@ PUBLIC ??0Renderable@gfnd@hh@@QEAA@PEAVIAllocator@fnd@csl@@@Z
     mov rax, 0151fbff10h
     jmp rax
 
-PUBLIC ??_DRenderable@GOCRenderTexture2d@gfx@app@@QEAAXXZ
-??_DRenderable@GOCRenderTexture2d@gfx@app@@QEAAXXZ:
-    mov rax, 0151fc2e40h
-    jmp rax
-
 PUBLIC ??_DMoviePlayerRenderable@gfx@app@@QEAAXXZ
 ??_DMoviePlayerRenderable@gfx@app@@QEAAXXZ:
     mov rax, 0151fc2e40h
@@ -48928,6 +49588,11 @@ PUBLIC ??_DJopProgress@user@app@@QEAAXXZ
 PUBLIC ??_DJopAllStatsProgress@user@app@@QEAAXXZ
 ??_DJopAllStatsProgress@user@app@@QEAAXXZ:
     mov rax, 015285c570h
+    jmp rax
+
+PUBLIC ?REL_UnkFunc19@RetroEngineV5uBridge@game@app@@UEAAXXZ
+?REL_UnkFunc19@RetroEngineV5uBridge@game@app@@UEAAXXZ:
+    mov rax, 0152f12b4eh
     jmp rax
 
 PUBLIC ??0FileSystemNative@fnd@hh@@QEAA@PEAVIAllocator@1csl@@@Z
@@ -49208,6 +49873,36 @@ PUBLIC ??_DVisibilityAnimationResource@needle@hh@@QEAAXXZ
 PUBLIC ??_DCast@SurfRide@@QEAAXXZ
 ??_DCast@SurfRide@@QEAAXXZ:
     mov rax, 015a5c5e00h
+    jmp rax
+
+PUBLIC ?CreateEffectCast@Cast@SurfRide@@QEAAXPEAX@Z
+?CreateEffectCast@Cast@SurfRide@@QEAAXPEAX@Z:
+    mov rax, 015a5c8530h
+    jmp rax
+
+PUBLIC ?GetScene@Project@SurfRide@@QEAAPEAVScene@2@PEBD@Z
+?GetScene@Project@SurfRide@@QEAAPEAVScene@2@PEBD@Z:
+    mov rax, 015a6a9d40h
+    jmp rax
+
+PUBLIC ?ApplyAnimation@Layer@SurfRide@@QEAA_NH@Z
+?ApplyAnimation@Layer@SurfRide@@QEAA_NH@Z:
+    mov rax, 015a9f38c0h
+    jmp rax
+
+PUBLIC ?SetHideFlag@Scene@SurfRide@@QEAAX_N@Z
+?SetHideFlag@Scene@SurfRide@@QEAAX_N@Z:
+    mov rax, 015ab584b0h
+    jmp rax
+
+PUBLIC ?SetTextureData@TextureList@SurfRide@@QEAAXPEAVTextureData@2@@Z
+?SetTextureData@TextureList@SurfRide@@QEAAXPEAVTextureData@2@@Z:
+    mov rax, 015abd35f0h
+    jmp rax
+
+PUBLIC ?ResolveAddress@BinaryData@SurfRide@@SAXPEAX@Z
+?ResolveAddress@BinaryData@SurfRide@@SAXPEAX@Z:
+    mov rax, 015abd6200h
     jmp rax
 
 PUBLIC ?Alloc@FreeListHeapBase@fnd@csl@@UEAAPEAX_K0@Z
