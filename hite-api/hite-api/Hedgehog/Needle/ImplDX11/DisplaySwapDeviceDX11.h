@@ -13,9 +13,9 @@ namespace hh::needle::ImplDX11 {
         virtual unsigned int UnkFunc1() override;
         virtual void UnkFunc2(uint8_t* unkParam1, uint8_t* unkParam2) override;
         virtual void* UnkFunc3() override;
-        virtual bool ResizeBuffers(unsigned int* width, unsigned int* height) override;
+        virtual uint64_t UnkFunc4() override;
         virtual uint64_t UnkFunc5() override;
-        virtual uint64_t UnkFunc6() override;
+        virtual bool ResizeBuffers(unsigned int* width, unsigned int* height) override;
         virtual uint64_t UnkFunc7() override;
         virtual void SetFullScreenState(bool fullscreen) override;
         virtual bool GetFullScreenState() override;
@@ -26,8 +26,8 @@ namespace hh::needle::ImplDX11 {
         virtual uint64_t UnkFunc14() override;
         virtual uint64_t UnkFunc15() override;
         virtual uint64_t UnkFunc16() override {}
-        virtual bool Present(unsigned int flags) override;
+        virtual uint64_t UnkFunc17() override;
         virtual uint64_t UnkFunc18() override;
-        virtual uint64_t UnkFunc19() override;
+        virtual bool Present(unsigned int flags) override;
     };
 }

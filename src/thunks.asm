@@ -33105,6 +33105,11 @@ PUBLIC ?UnkFunc19@DisplaySwapDeviceDX11@ImplDX11@needle@hh@@UEAA_KXZ
     mov rax, 0140957d40h
     jmp rax
 
+PUBLIC ?Present@DisplaySwapDeviceDX11@ImplDX11@needle@hh@@UEAA_NI@Z
+?Present@DisplaySwapDeviceDX11@ImplDX11@needle@hh@@UEAA_NI@Z:
+    mov rax, 0140957d40h
+    jmp rax
+
 PUBLIC ?UnkFunc16@DisplaySwapDeviceDX11@ImplDX11@needle@hh@@UEAA_KXZ
 ?UnkFunc16@DisplaySwapDeviceDX11@ImplDX11@needle@hh@@UEAA_KXZ:
     mov rax, 0140957df0h
@@ -33117,6 +33122,11 @@ PUBLIC ?UnkFunc6@DisplaySwapDeviceDX11@ImplDX11@needle@hh@@UEAA_KXZ
 
 PUBLIC ?ResizeBuffers@DisplaySwapDeviceDX11@ImplDX11@needle@hh@@UEAA_NPEAI0@Z
 ?ResizeBuffers@DisplaySwapDeviceDX11@ImplDX11@needle@hh@@UEAA_NPEAI0@Z:
+    mov rax, 0140957e60h
+    jmp rax
+
+PUBLIC ?UnkFunc4@DisplaySwapDeviceDX11@ImplDX11@needle@hh@@UEAA_KXZ
+?UnkFunc4@DisplaySwapDeviceDX11@ImplDX11@needle@hh@@UEAA_KXZ:
     mov rax, 01409584b0h
     jmp rax
 
@@ -33130,8 +33140,8 @@ PUBLIC ?UnkFunc2@DisplaySwapDeviceDX11@ImplDX11@needle@hh@@UEAAXPEAE0@Z
     mov rax, 0140958520h
     jmp rax
 
-PUBLIC ?Present@DisplaySwapDeviceDX11@ImplDX11@needle@hh@@UEAA_NI@Z
-?Present@DisplaySwapDeviceDX11@ImplDX11@needle@hh@@UEAA_NI@Z:
+PUBLIC ?UnkFunc17@DisplaySwapDeviceDX11@ImplDX11@needle@hh@@UEAA_KXZ
+?UnkFunc17@DisplaySwapDeviceDX11@ImplDX11@needle@hh@@UEAA_KXZ:
     mov rax, 01409585b0h
     jmp rax
 
@@ -36570,11 +36580,6 @@ PUBLIC ?UnkFunc5@RenderManagerBase@gfnd@hh@@UEAA_KXZ
     mov rax, 0140a4bb78h
     jmp rax
 
-PUBLIC ?OnGOCVisualEvent@GOCVisual@gfx@hh@@UEAAXW4GOCVisualEvent@123@IPEAX@Z
-?OnGOCVisualEvent@GOCVisual@gfx@hh@@UEAAXW4GOCVisualEvent@123@IPEAX@Z:
-    mov rax, 0140a4bb78h
-    jmp rax
-
 PUBLIC ?GetShape@GOCCollider@physics@hh@@UEBAXAEAUColliShape@23@@Z
 ?GetShape@GOCCollider@physics@hh@@UEBAXAEAUColliShape@23@@Z:
     mov rax, 0140a4bb78h
@@ -38402,6 +38407,11 @@ PUBLIC ?Render@Renderable@gfnd@hh@@UEAAXPEBVRenderableParameter@23@@Z
 
 PUBLIC ?Render@Listener@GOCRenderTexture2d@gfx@app@@UEAAXPEBVRenderableParameter@gfnd@hh@@@Z
 ?Render@Listener@GOCRenderTexture2d@gfx@app@@UEAAXPEBVRenderableParameter@gfnd@hh@@@Z:
+    mov rax, 0140a4bb78h
+    jmp rax
+
+PUBLIC ?OnGOCVisualEvent@GOCVisual@gfx@hh@@UEAAXW4GOCVisualEvent@123@IPEAX@Z
+?OnGOCVisualEvent@GOCVisual@gfx@hh@@UEAAXW4GOCVisualEvent@123@IPEAX@Z:
     mov rax, 0140a4bb78h
     jmp rax
 

@@ -2712,8 +2712,8 @@
 1403a75a0,??0RetroEngineV5u@retroenginev5u@app@@QEAA@PEAVIAllocator@fnd@csl@@@Z,0
 1403a7630,??_GRetroEngineV5u@retroenginev5u@app@@QEAAXXZ,0
 1403aebd0,??0SoundDirector@snd@app@@QEAA@PEAVIAllocator@fnd@csl@@@Z,0
-1403aee30,??_GSoundDirector@snd@app@@QEAAXXZ,0
-1403aee30,??_DSoundDirector@snd@app@@QEAAXXZ,0
+1403aee30,??_GSoundDirector@snd@app@@QEAAXXZ,1
+1403aee30,??_DSoundDirector@snd@app@@QEAAXXZ,1
 1403af190,?GameServiceRemovedCallback@SoundDirector@snd@app@@UEAAXPEAVGameService@game@hh@@@Z,1
 1403af1a0,?GetRuntimeTypeInfo@SoundDirector@snd@app@@UEBAPEAXXZ,1
 1403af1b0,?UpdateCallback@SoundDirector@snd@app@@UEAAXPEAVGameManager@game@hh@@AEBUGameStepInfo@56@@Z,1
@@ -7638,13 +7638,15 @@
 140957c80,?UnkFunc14@DisplaySwapDeviceDX11@ImplDX11@needle@hh@@UEAA_KXZ,1
 140957d20,?UnkFunc00@DisplaySwapDeviceDX11@ImplDX11@needle@hh@@UEAA_KXZ,1
 140957d40,?UnkFunc19@DisplaySwapDeviceDX11@ImplDX11@needle@hh@@UEAA_KXZ,1
+140957d40,?Present@DisplaySwapDeviceDX11@ImplDX11@needle@hh@@UEAA_NI@Z,1
 140957df0,?UnkFunc16@DisplaySwapDeviceDX11@ImplDX11@needle@hh@@UEAA_KXZ,1
 140957e60,?UnkFunc6@DisplaySwapDeviceDX11@ImplDX11@needle@hh@@UEAA_KXZ,1
+140957e60,?ResizeBuffers@DisplaySwapDeviceDX11@ImplDX11@needle@hh@@UEAA_NPEAI0@Z,1
 140958370,j_?SetFullScreenState@DisplaySwapDeviceDX11@ImplDX11@needle@hh@@UEAAX_N@Z,1
-1409584b0,?ResizeBuffers@DisplaySwapDeviceDX11@ImplDX11@needle@hh@@UEAA_NPEAI0@Z,1
+1409584b0,?UnkFunc4@DisplaySwapDeviceDX11@ImplDX11@needle@hh@@UEAA_KXZ,1
 1409584c0,?UnkFunc10@DisplaySwapDeviceDX11@ImplDX11@needle@hh@@UEAA_KXZ,1
 140958520,?UnkFunc2@DisplaySwapDeviceDX11@ImplDX11@needle@hh@@UEAAXPEAE0@Z,1
-1409585b0,?Present@DisplaySwapDeviceDX11@ImplDX11@needle@hh@@UEAA_NI@Z,1
+1409585b0,?UnkFunc17@DisplaySwapDeviceDX11@ImplDX11@needle@hh@@UEAA_KXZ,1
 1409585d0,?GetFullScreenState@DisplaySwapDeviceDX11@ImplDX11@needle@hh@@UEAA_NXZ,1
 140959b00,?SetDebugObjectName@VertexLayoutImpl@ImplDX11@needle@hh@@UEAAXPEBD@Z,1
 14095bf80,?CollectProfilingData@GpuTimer@ImplDX11@needle@hh@@QEAAXXZ,1
@@ -8362,7 +8364,6 @@
 140a4bb78,?UnkFunc2@RenderManagerBase@gfnd@hh@@UEAA_KXZ,1
 140a4bb78,?UnkFunc3@RenderManagerBase@gfnd@hh@@UEAA_KXZ,1
 140a4bb78,?UnkFunc5@RenderManagerBase@gfnd@hh@@UEAA_KXZ,1
-140a4bb78,?OnGOCVisualEvent@GOCVisual@gfx@hh@@UEAAXW4GOCVisualEvent@123@IPEAX@Z,1
 140a4bb78,?GetShape@GOCCollider@physics@hh@@UEBAXAEAUColliShape@23@@Z,1
 140a4bb78,?UnkFunc4@GOCAnimation@anim@hh@@UEAA_KXZ,1
 140a4bb78,?UnkFunc1@Blur@SurfRide@@UEAA_JXZ,1
@@ -8730,6 +8731,7 @@
 140a4bb78,?OnCreateRenderManager@SupportFX@needle@hh@@UEAAXPEAVRenderManager@23@@Z,1
 140a4bb78,?Render@Renderable@gfnd@hh@@UEAAXPEBVRenderableParameter@23@@Z,1
 140a4bb78,?Render@Listener@GOCRenderTexture2d@gfx@app@@UEAAXPEBVRenderableParameter@gfnd@hh@@@Z,1
+140a4bb78,?OnGOCVisualEvent@GOCVisual@gfx@hh@@UEAAXW4GOCVisualEvent@123@IPEAX@Z,1
 140a4c3e0,?IsValidToWrite@SConstantData@SParameterBuffer@ImplDX11@needle@hh@@QEAA_NPEAXI@Z,1
 140a4c7bc,?Construct@BossStatusConfig@rfl@heur@@CAXPEAU123@PEAVIAllocator@fnd@csl@@@Z,1
 140a4d10c,?Setup@DvElementModelClipping@dv@app@@UEAAXPEAX@Z,1
