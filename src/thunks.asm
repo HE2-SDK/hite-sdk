@@ -17094,6 +17094,11 @@ PUBLIC ?OnGOCVisualEvent@GOCVisualModel@gfx@hh@@UEAAXW4GOCVisualEvent@GOCVisual@
 ?OnGOCVisualEvent@GOCVisualModel@gfx@hh@@UEAAXW4GOCVisualEvent@GOCVisual@23@IPEAX@Z:
     mov rax, 014059bf20h
     jmp rax
+	
+PUBLIC ?OnGOCVisualEvent@GOCVisualTransformed@gfx@hh@@UEAAXW4GOCVisualEvent@GOCVisual@23@IPEAX@Z
+?OnGOCVisualEvent@GOCVisualTransformed@gfx@hh@@UEAAXW4GOCVisualEvent@GOCVisual@23@IPEAX@Z:
+    mov rax, 014059a2c0h
+    jmp rax
 
 PUBLIC ?SetTexSrtBlender@GOCVisualModel@gfx@hh@@AEAAXPEAVTexSrtBlender@23@@Z
 ?SetTexSrtBlender@GOCVisualModel@gfx@hh@@AEAAXPEAVTexSrtBlender@23@@Z:

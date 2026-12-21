@@ -4208,6 +4208,7 @@
 14059bd10,?GetVisAnimBlender@GOCVisualModel@gfx@hh@@QEBAPEAVVisAnimBlender@23@XZ,1
 14059bd20,?OnGOCEvent@GOCVisualModel@gfx@hh@@UEAAXW4GOCEvent@GOComponent@game@3@AEAVGameObject@63@PEAX@Z,1
 14059bf20,?OnGOCVisualEvent@GOCVisualModel@gfx@hh@@UEAAXW4GOCVisualEvent@GOCVisual@23@IPEAX@Z,1
+14059a2c0,?OnGOCVisualEvent@GOCVisualTransformed@gfx@hh@@UEAAXW4GOCVisualEvent@GOCVisual@23@IPEAX@Z,1
 14059c9a0,?SetTexSrtBlender@GOCVisualModel@gfx@hh@@AEAAXPEAVTexSrtBlender@23@@Z,1
 14059cb90,?SetVisAnimBlender@GOCVisualModel@gfx@hh@@AEAAXPEAVVisAnimBlender@23@@Z,1
 14059cc20,?SetRootNode@GOCVisualModel@gfx@hh@@QEAAXH@Z,1
