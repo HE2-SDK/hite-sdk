@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.28)
-project(hite-sdk VERSION 0.1.8
+project(hite-sdk VERSION 0.1.9
                    DESCRIPTION "An SDK for Sonic Origins"
                    LANGUAGES CXX ASM_MASM)
 
@@ -11,7 +11,7 @@ set(CMAKE_ASM_MASM_CREATE_STATIC_LIBRARY "<CMAKE_AR> /OUT:<TARGET> <LINK_FLAGS> 
 set(UCSL_EIGEN_MATH ON)
 
 include(FetchContent)
-FetchContent_Declare(universal-cslib GIT_REPOSITORY https://github.com/angryzor/universal-cslib.git GIT_TAG v1.0.52 FIND_PACKAGE_ARGS)
+FetchContent_Declare(universal-cslib GIT_REPOSITORY https://github.com/angryzor/universal-cslib.git GIT_TAG v1.0.57 FIND_PACKAGE_ARGS)
 FetchContent_MakeAvailable(universal-cslib)
 
 add_library(hite-sdk STATIC)
